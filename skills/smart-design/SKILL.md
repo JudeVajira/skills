@@ -1,0 +1,133 @@
+---
+name: smart-design
+description: Prioritise UI/UX improvements when designing, reviewing, or building desktop, web, and mobile interfaces. Focus on usability, colour, visual hierarchy, accessibility, and perceived performance.
+license: Apache-2.0
+---
+
+# UI/UX priorities
+
+Start with simple changes that have the most impact on the main task.
+
+Use these principles to decide what users should be able to see, do, and recover from. The examples are illustrative and non-exhaustive. Draw on design, psychology, accessibility, and engineering to explore other solutions that fit the task, audience, and platform.
+
+When choosing a palette, reviewing contrast, or adapting a theme, use [Colour and perception](references/colour-and-perception.md).
+
+## Platform key
+
+- **All** applies across platforms.
+- **Desktop** and **Mobile App** refer to installed desktop and mobile apps.
+- **Web-Any** covers both **Web-Mobile** and **Web-Desktop**. For responsive sites, check both layouts.
+
+Use the target device and input method to refine these defaults. Check touch targets and reach on touchscreen desktops, keyboard access on mobile devices with keyboards, and one-handed use on phones.
+
+## 1. Essential
+
+| Concept | What to consider | Platform |
+| --- | --- | --- |
+| **Cognitive load** | Keep each step focused. Remove distractions, repeated decisions, and details users do not need yet. | All |
+| **Information hierarchy** | Lead with what users need to decide. Keep supporting details close to the action they inform. | All |
+| **Visual hierarchy** | Use size, position, and contrast to lead the eye from the key information to the next action. | All |
+| **Plain language** | Use familiar terms. Name actions by their outcome, such as “Save draft”. | All |
+| **Recognition over recall** | Show relevant options, previous choices, and reference values where users need them. | All |
+| **Intuitive iconography** | Use icon-only controls for familiar, unambiguous, low-risk actions. Give other actions visible labels. | All |
+| **Discoverability** | Make frequent actions visible. Offer a clear route to features hidden behind gestures or menus. | All |
+| **Information scent** | Use labels and previews that help users predict where a link leads or what a menu contains. | All |
+| **Primary action** | Make the next step easy to spot. Give secondary actions less visual emphasis. | All |
+| **Platform conventions** | Follow familiar navigation, gestures, and control behaviour on each target platform. | All |
+| **Accessibility** | Make the whole task usable with supported input methods and assistive technologies, including error recovery. | All |
+| **Readability** | Keep lines easy to follow and text legible at normal and enlarged sizes. Prevent clipping and overlap. | All |
+| **Contrast** | Keep text, controls, and state changes distinct even over images or changing backgrounds. | All |
+| **Luminance contrast** | Measure contrast against the rendered background. Adjust each theme and state to meet the applicable threshold. | All |
+| **Semantic colours** | Use consistent colour roles for actions, warnings, errors, and success across the product. | All |
+| **Colour independence** | Pair colour with labels, shapes, or icons so status and selection remain clear without colour. | All |
+| **Colour vision accessibility** | Check which colours users may confuse. Vary lightness or add patterns to keep categories distinct. | All |
+| **Figure–ground perception** | Separate active controls and dialogs from surrounding content with spacing, boundaries, or contrast. | All |
+| **Accessible names** | Name every control for assistive technologies. For icon-only buttons, describe the action the icon triggers. | All |
+| **Reduced motion** | Respect reduced motion preferences. Replace unnecessary movement with clear, stable cues for state changes. | All |
+| **Keyboard navigation** | Support a logical keyboard path through the task. Let users operate and exit controls without getting trapped. | Desktop, Web-Any |
+| **Focus management** | Move focus with the task. When a dialog closes, return focus to its opener or the next logical control. | All |
+| **Visible focus** | Give focus a distinct visual marker. Keep the focused control clear of sticky bars and overlays. | Desktop, Web-Any |
+| **Touch targets** | Give small icons generous tap areas. Separate adjacent targets to prevent accidental taps. | Web-Mobile, Mobile App |
+| **Error prevention** | Catch invalid input early, protect unsaved work, and prevent duplicate submissions. | All |
+| **Sensible defaults** | Preselect common, low-risk choices. Leave consequential decisions to the user. | All |
+| **User control** | Let users pause, cancel, or go back where possible. Warn before discarding their work. | All |
+| **Perceived latency** | Respond immediately to taps, clicks, and keystrokes. Clearly show loading, progress, and completion. | All |
+| **Immediate feedback** | Acknowledge a press at the control immediately. Confirm success only when the outcome is known. | All |
+| **System status** | Keep pending work visible. Show the outcome and what the user can do next if something fails. | All |
+| **Context preservation** | Restore relevant filters, selections, scroll position, and unfinished edits when users return. | All |
+| **Layout stability** | Reserve space for incoming content. Keep updates from moving controls under a pointer or finger. | All |
+| **Responsive layout** | Reflow content and keep key actions reachable as windows resize, screens rotate, or the keyboard opens. | All |
+
+## 2. Important
+
+Consider these during design. Apply them where they make the task clearer, easier, or more responsive.
+
+| Concept | What to consider | Platform |
+| --- | --- | --- |
+| **Progressive disclosure** | Show essentials first. Reveal advanced options as needed. Keep costs, risks, and active overrides visible. | All |
+| **Progressive onboarding** | Introduce features when users first need them. Let experienced users skip or dismiss guidance. | All |
+| **Choice architecture** | Make trade-offs clear. Present alternatives fairly through labels, ordering, and defaults. | All |
+| **Hick’s law** | Group similar choices by intent and keep options easy to compare side by side. | All |
+| **Visual salience** | Draw attention to the most relevant change or exception. Tone down competing decoration. | All |
+| **Preattentive processing** | Use a distinct shape, size, or colour to make exceptions visible at a glance. | All |
+| **Visual weight** | Reduce the size, density, or contrast of secondary elements that overpower the main task. | All |
+| **Accent colour hierarchy** | Reserve strong accents for priority actions and states. Use quieter treatments for secondary elements. | All |
+| **Theme adaptation** | Preserve emphasis, status meanings, and surface boundaries across light and dark themes. | All |
+| **Typography** | Use consistent sizes and weights to distinguish headings, labels, and body text. | All |
+| **Proportion and scale** | Size controls and content in proportion to their importance and the available space. | All |
+| **Spacing** | Keep related elements closer together than unrelated ones. | All |
+| **Negative space** | Leave room around key content without pushing related actions or comparisons out of view. | All |
+| **Visual rhythm** | Repeat spacing and type patterns so users can scan rows and sections predictably. | All |
+| **Alignment** | Align related edges and text baselines. Line up comparable figures by place value. | All |
+| **Optical alignment** | Adjust irregular shapes such as play icons until they look centred inside their controls. | All |
+| **Gestalt principles** | Use proximity and similarity to show relationships. Use continuous lines or alignment to guide scanning. | All |
+| **Visual grouping** | Place labels, actions, and errors close to the item they affect, even when the layout wraps. | All |
+| **Aesthetic–usability effect** | Test whether users can finish the task without hesitation or mistakes, even when the screen looks polished. | All |
+| **Affordance** | Support each action on the target device. Provide touch and keyboard access to controls revealed on hover. | All |
+| **Perceived affordance** | Make interactive elements look actionable. Avoid styling static content like buttons or links. | All |
+| **Signifiers** | Show how to use less obvious controls, such as a handle on a row that users can reorder. | All |
+| **Symbol familiarity** | Use symbols people already know from their devices and everyday tools. | All |
+| **Semantic transparency** | Choose icons that suggest the intended action. Add text if the same symbol could imply a different action. | All |
+| **Icon consistency** | Use the same icon for the same action across screens and toolbars. | All |
+| **Contextual affordances** | Place relevant actions beside the item they affect or reveal them when users select it. | All |
+| **Direct manipulation** | Let users move or edit items directly when useful. Offer another way to perform drag actions. | All |
+| **Interaction cost** | Remove unnecessary steps, reuse valid input, and calculate values users would otherwise work out by hand. | All |
+| **Fitts’s law** | Enlarge frequent targets and place them near the previous step to reduce pointer or finger travel. | All |
+| **Spatial consistency** | Keep recurring controls in predictable places across screens and state changes. | All |
+| **Feedforward** | Before users commit, show what will change, which items are affected, and any cost. | All |
+| **Microinteractions** | Show small state changes clearly. Add tactile cues where useful without delaying the next action. | All |
+| **Interaction continuity** | Preserve focus, cursor position, and active gestures while content updates in the background. | All |
+| **Automatic reconnection** | Reconnect automatically after a drop. Preserve edits and show when the app is back in sync. | All |
+| **Silent retry** | Limit background retries to temporary failures and actions safe to repeat. Surface persistent failures. | All |
+| **Optimistic UI** | Show safe, reversible changes immediately. On failure, restore the prior state and explain what happened. | All |
+| **Progressive rendering** | Display usable sections as they arrive. Mark partial results until the remaining data loads. | All |
+| **Skeleton screens** | Match placeholders to the final layout during noticeable waits. Skip them for near-instant loads. | All |
+| **Latency masking** | Keep useful content visible and independent actions available. Show results as soon as they are ready. | All |
+| **Empty-state guidance** | Explain the cause and offer a relevant action, such as creating a first item, clearing filters, or retrying. | All |
+| **Touch ergonomics** | Place controls within reach so fingers do not cover the content users need to see. | Web-Mobile, Mobile App |
+| **One-handed use** | Keep common phone actions within thumb reach for either hand without requiring a change of grip. | Web-Mobile, Mobile App |
+| **Data provenance** | Show the source of key values. Let users trace totals or estimates to their inputs. | All |
+| **Data freshness** | Show the last successful update. Flag stale values and refresh before time-sensitive decisions. | All |
+| **Units** | Show units, currencies, and time zones beside values wherever ambiguity could affect a decision. | All |
+| **Precision** | Show enough detail for the decision. Avoid rounding away important differences or implying false accuracy. | All |
+
+## 3. Optional
+
+Consider these only after simpler fixes are in place and the likely benefit justifies both the effort and the added complexity.
+
+| Concept | What to consider | Platform |
+| --- | --- | --- |
+| **Error recovery** | Explain what went wrong, retain valid input, and offer a clear way to continue. | All |
+| **Deferred error reporting** | Delay only non-urgent alerts during recovery. Report blocked tasks and risks to user data immediately. | All |
+| **Forgiving interactions** | Make common slips easy to correct, for example by allowing users to restore recently deleted items. | All |
+| **Undo** | Offer a clear way to reverse a completed change. Show any time limit before the option expires. | All |
+| **Retry** | Let users retry with their input intact. Check uncertain outcomes first to avoid duplicate actions. | All |
+| **Draft restoration** | Recover unfinished work after interruptions. Let users resume or discard a draft and explain when it expires. | All |
+| **Keyboard shortcuts** | Offer discoverable shortcuts for repeated actions. Avoid conflicts with platform and assistive technology shortcuts. | Desktop, Web-Desktop |
+| **Bulk actions** | Let users apply one action to multiple items. Show the count and clarify whether selection spans pages. | All |
+| **Saved views** | Let users save and reopen frequently used combinations of filters, sorting, and columns. | All |
+| **Contextual help** | Place a brief hint or example where users need it. Keep the task in view. | All |
+| **Von Restorff effect** | Give an item worth remembering a distinctive treatment that sets it apart from similar items. | All |
+| **Lazy loading** | Load deferred content as users approach it. Keep scrolling, search, and navigation working. | All |
+| **Stale-while-revalidate** | Show cached values and their age when older data is still useful. Refresh in place and flag failures. | All |
+| **Prefetching** | Prefetch likely next screens only when the expected time savings justify the data, battery, and memory cost. | All |

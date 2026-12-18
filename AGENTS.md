@@ -1,0 +1,22 @@
+# Maintaining the skill collection
+
+This file covers packaging, privacy, and checks across the repository. There are no nested agent guides. Each `skills/<name>/SKILL.md` contains the instructions users install.
+
+- [README](README.md) covers installation, usage examples, and local verification.
+- [Research notes](docs/agent/research.md) cover the skill format, CLI discovery, and companion skill examples.
+- [Validator](scripts/validate.py) checks metadata and local links and flags common privacy risks.
+
+## Codex Repo Memory Metadata
+- `specVersion: 1`
+- `initializerSkill: agents-md-init@2`
+- `maintenanceSkill: repo-memory@4`
+- `capabilities: adaptive-layout, eager-memory-updates, scoped-agents, convention-tracking, topic-files-optional, proactive-splitting, progressive-indexes, relationship-links, link-style-guidance, frontmatter-default, change-log-optional, large-tree-grouping, repo-skills-optional, research-memory-optional, reference-layers-optional, permissive-validation, validation-checklist`
+
+## Publishing skills
+
+- Keep one installable folder per skill under `skills/`. Match the frontmatter name to the folder. Put required references inside that folder and use relative Markdown links.
+- `agents-md-init` handles setup. `repo-memory` is an optional companion for maintenance. Refer to companion skills by name so a single installation still works.
+- In `smart-design`, keep one concept per row. Preserve the priority and platform columns. Describe the desired behaviour concisely and leave room for other solutions.
+- Use public, generic examples. Check every file for private project names, personal details, local paths, and credentials before publishing. Keep private guidance outside the tracked files.
+- Run the checks in the README and review the staged diff. Use `--list` to verify discovery without installing.
+- Keep setup and usage in the README. Maintain durable repository conventions here and update research notes when sources change. Use `repo-memory` when available.

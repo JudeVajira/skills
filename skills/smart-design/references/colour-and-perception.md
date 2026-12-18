@@ -1,0 +1,38 @@
+# Colour and perception
+
+Start with the product's existing palette. Choose surface and text colours together, then assign accents and status colours. Check each pairing in the actual interface, including focus, selection, and error states.
+
+## Contrast checks
+
+For web interfaces, use [WCAG 2.2 AA text contrast](https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html) and [non-text contrast](https://www.w3.org/WAI/WCAG22/Understanding/non-text-contrast.html).
+
+| Check | Minimum contrast ratio |
+| --- | --- |
+| Normal text | 4.5:1 against its background |
+| Large text (at least 18 pt or 14 pt bold) | 3:1 against its background |
+| Visual cues needed to identify controls, states, and meaningful graphics | 3:1 against adjacent colours |
+
+Check the rendered colours in each supported theme. Pair colour with a [second visual cue](https://www.w3.org/WAI/WCAG22/Understanding/use-of-color.html), such as a label or icon, when it conveys meaning.
+
+## Important
+
+| Concept | What to consider | Platform |
+| --- | --- | --- |
+| **Colour harmony** | Choose hues that work together while keeping actions, surfaces, and status indicators distinct. | All |
+| **Tonal palettes** | Build lighter and darker shades for surfaces and controls. Preserve their hierarchy across interaction states. | All |
+| **Chroma** | Use vivid colours to guide attention and muted shades to reduce competition from surrounding elements. | All |
+| **Perceptual uniformity** | Adjust palette steps until they look evenly spaced. A colour space such as OKLCH can help. | All |
+| **Simultaneous contrast** | Compare a colour on its actual backgrounds. Adjust it where its surroundings change the intended emphasis. | All |
+| **Colour temperature** | Compare warm and cool tones in context. Choose a balance that fits the intended mood. | All |
+| **Colour psychology** | Check colour associations against the audience, culture, and task before relying on them. | All |
+
+## Optional
+
+Use these as starting points when they suit the product. Give readability and meaning priority.
+
+| Concept | What to consider | Platform |
+| --- | --- | --- |
+| **60–30–10 rule** | Try a rough split of 60% dominant colour, 30% secondary, and 10% accent. Adjust it to suit the hierarchy. | All |
+| **Complementary colours** | Use opposing hues to distinguish elements. Vary their intensity so the main action stands out. | All |
+| **Analogous colours** | Use neighbouring hues for cohesion. Keep different states distinct through lightness, shape, or labels. | All |
+| **Dynamic colour** | Preserve contrast, brand cues, and status meanings when system or user colours change. | All |

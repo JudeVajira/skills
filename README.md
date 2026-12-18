@@ -1,0 +1,64 @@
+# Agent skills
+
+Three independent skills for designing interfaces and keeping repository guidance useful. Install just the skills you need.
+
+| Skill | When to use it |
+| --- | --- |
+| [smart-design](skills/smart-design/SKILL.md) | Design or review a desktop, web, or mobile interface. Prioritise the main task, accessibility, and feedback. Includes a [colour and contrast guide](skills/smart-design/references/colour-and-perception.md). |
+| [agents-md-init](skills/agents-md-init/SKILL.md) | Create an initial `AGENTS.md` or reorganise an existing one around the actual repository. |
+| [repo-memory](skills/repo-memory/SKILL.md) | Keep project conventions, setup guidance, and links accurate as the code changes. Separate shared guidance from private notes. |
+
+## Install
+
+Use [Node.js with npm](https://nodejs.org/) and Git. Run the [Skills CLI](https://github.com/vercel-labs/skills/blob/main/docs/commands.md) from the project where you want to use the skill.
+
+Preview the available skills without installing them.
+
+```sh
+npx skills add JudeVajira/skills --list
+```
+
+Choose a command to install one skill in the current project.
+
+```sh
+npx skills add JudeVajira/skills --skill smart-design
+npx skills add JudeVajira/skills --skill agents-md-init
+npx skills add JudeVajira/skills --skill repo-memory
+```
+
+For repository setup and ongoing maintenance, install the two companion skills together. Use `agents-md-init` for the initial structure and `repo-memory` to keep it current.
+
+```sh
+npx skills add JudeVajira/skills --skill agents-md-init repo-memory
+```
+
+To make all three available to Codex across projects, run this command instead.
+
+```sh
+npx skills add JudeVajira/skills --skill smart-design agents-md-init repo-memory -a codex -g
+```
+
+Omit `-g` for project scope. Each skill includes its own references and needs no build step.
+
+## Try it in Codex
+
+- `$smart-design Review the checkout on a phone. What happens if I tap Pay twice during a slow connection?`
+- `$agents-md-init Inspect this repository and create a concise AGENTS.md. Link to existing setup instructions.`
+- `$repo-memory Check the project guidance against the new test commands. Fix stale instructions and keep private notes local.`
+
+## Validate a local copy
+
+Clone the repository and run the checks from its root. [uv](https://docs.astral.sh/uv/) manages the validator's Python dependencies. You only need it to run the checks.
+
+```sh
+git clone https://github.com/JudeVajira/skills.git
+cd skills
+uv run scripts/validate.py
+npx skills add ./ --list
+```
+
+The validator checks skill metadata, local links, and common privacy risks in the skill Markdown files. Review all content for personal or confidential details before publishing. Automated checks cannot recognise every private project name.
+
+## Licence
+
+[Apache License 2.0](LICENSE) · [Attribution](NOTICE)
