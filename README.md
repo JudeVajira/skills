@@ -46,6 +46,7 @@ Omit `-g` for project scope. Each skill includes its own references and needs no
 
 - `$smart-design Review this inventory screen. Which fields should staff be able to compare without scrolling? Keep it readable on a phone.`
 - `$smart-design Make filtering this list feel responsive. Check what happens when I change filters quickly or turn on reduced motion.`
+- `$smart-design Review this capacity meter on first load, when usage changes and when it crosses the alert threshold.`
 - `$smart-design Review the checkout on a phone. What happens if I tap Pay twice during a slow connection?`
 - `$agents-md-init Inspect this repository and create a concise AGENTS.md. Link to existing setup instructions.`
 - `$repo-memory Check the project guidance against the new test commands. Fix stale instructions and keep private notes local.`

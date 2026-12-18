@@ -20,13 +20,13 @@ When the brief leaves the visual direction open, consider two contrasting compos
 
 ## Motion and responsiveness
 
-Make the interface feel alive when people use it. Let the control respond at once, then draw attention to what changed and where. Match the movement to the product and how often people repeat the action. Keep text readable and controls available throughout. For interactive screens, use [Motion and interaction](references/motion-and-interaction.md) to choose and test transitions.
+Consider how the screen first appears, how it responds to input and how it shows changes in data. Let controls respond at once. Use motion to show magnitude, connect an action to its result or draw attention to a new warning. Match the emphasis to the urgency and keep frequent actions subtle. Keep text readable and controls available throughout. Use [Motion and interaction](references/motion-and-interaction.md) to choose and test these cues.
 
 ## Second design pass
 
 Once the interface is complete, inspect the rendered design at representative screen sizes and try the main task. Critique the composition, hierarchy, typography, use of space and usability.
 
-Watch transitions at normal speed. Repeat a frequent action quickly, reverse it mid-transition where possible, and check the result with reduced motion. Preserve what works and refine the weakest aspects. Render the result again and check that the changes help without introducing new problems.
+Watch the first view and subsequent updates at normal speed. Repeat a frequent action quickly, reverse it mid-transition where possible, and check the result with reduced motion. Preserve what works and refine the weakest aspects. Render the result again and check that the changes help without introducing new problems.
 
 ## Platform key
 
