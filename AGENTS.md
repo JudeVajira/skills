@@ -19,6 +19,7 @@ This file covers packaging, privacy, and checks across the repository. There are
 - In `smart-design`, use P0, P1, and P2 in order of decreasing priority. Keep one concept per row and preserve the platform column. Describe the desired behaviour concisely and leave room for other solutions.
 - Keep visual guidance specific to the task and audience. When comparing layouts, check which facts remain visible and how many actions users need to retrieve them. Keep examples in the composition guide and avoid fixed density targets.
 - When evaluating design skills, judge visual appeal separately from task completion on desktop and mobile. Compare each revision with its own original at the same viewport and state. Report individual builds alongside averages. Try different product types before generalising from a result.
+- For motion comparisons, start each pair from the same layout. Align recordings to the input event and check rapid actions and reduced motion separately. Use timed frames to assess visual changes. Judge smoothness in playback.
 - Use public, generic examples. Check every file for private project names, personal details, local paths, and credentials before publishing. Keep private guidance outside the tracked files.
 - Run the checks in the README and review the staged diff. Use `--list` to verify discovery without installing.
 - Keep setup and usage in the README. Maintain durable repository conventions here and update research notes when sources change. Use `repo-memory` when available.

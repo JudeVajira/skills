@@ -1,6 +1,6 @@
 ---
 name: smart-design
-description: Design, build, or review desktop, web, and mobile interfaces. Match visual composition, information density, typography, colour, and interaction to the product, its users, and their task. Check accessibility and perceived performance.
+description: Design, build, or review desktop, web, and mobile interfaces. Match visual composition, information density, typography, colour, interaction, and motion to the product, its users, and their task. Check accessibility and perceived performance.
 license: Apache-2.0
 ---
 
@@ -18,9 +18,15 @@ Use the examples as starting points. Choose solutions that fit the task.
 
 When the brief leaves the visual direction open, consider two contrasting compositions before choosing one. Give the screen a recognisable character drawn from its subject. Let typography carry some of that character through scale, weight, rhythm or an expressive headline break. Keep controls and working text easy to read. Preserve a bold choice when it helps the design feel specific to this product, and drop decoration that competes with the task.
 
+## Motion and responsiveness
+
+Make the interface feel alive when people use it. Let the control respond at once, then draw attention to what changed and where. Match the movement to the product and how often people repeat the action. Keep text readable and controls available throughout. For interactive screens, use [Motion and interaction](references/motion-and-interaction.md) to choose and test transitions.
+
 ## Second design pass
 
-Once the interface is complete, inspect the rendered design at representative screen sizes and try the main task. Critique the composition, hierarchy, typography, use of space and usability. Preserve what works and refine the weakest aspects. Render the result again and check that the changes help without introducing new problems.
+Once the interface is complete, inspect the rendered design at representative screen sizes and try the main task. Critique the composition, hierarchy, typography, use of space and usability.
+
+Watch transitions at normal speed. Repeat a frequent action quickly, reverse it mid-transition where possible, and check the result with reduced motion. Preserve what works and refine the weakest aspects. Render the result again and check that the changes help without introducing new problems.
 
 ## Platform key
 
@@ -119,7 +125,11 @@ Consider these during design. Apply them where they make the task clearer, easie
 | **Fitts’s law** | Enlarge frequent targets and place them near the previous step to reduce pointer or finger travel. | All |
 | **Spatial consistency** | Keep recurring controls predictable as content changes. When the layout adapts, preserve the cues people use to find them again. | All |
 | **Feedforward** | Before users commit, show what will change, which items are affected, and any cost. | All |
-| **Microinteractions** | Show small state changes clearly. Add tactile cues where useful without delaying the next action. | All |
+| **Microinteractions** | Make a press, selection or toggle feel responsive at the point of input. Keep the result clear after the feedback ends. | All |
+| **Purposeful animation** | Use motion to connect an action to its effect, guide attention or help people follow a change. | All |
+| **State transitions** | Connect related states so users can follow what appeared, moved or disappeared. Keep stable parts still. | All |
+| **Timing** | Start promptly. Keep frequent actions quick and subtle. Let larger changes take only as long as users need to follow them. | All |
+| **Interruptible animation** | Let the next input redirect an active transition from its current position. Never queue outdated effects. | All |
 | **Interaction continuity** | Preserve focus, cursor position, and active gestures while content updates in the background. | All |
 | **Save status** | When edits can be mistaken for saved work, distinguish drafts from saved changes. Show delays or failures where the user is editing. | All |
 | **Automatic reconnection** | Reconnect automatically after a drop. Preserve edits and show when the app is back in sync. | All |
