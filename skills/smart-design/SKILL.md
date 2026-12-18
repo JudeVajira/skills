@@ -8,9 +8,19 @@ license: Apache-2.0
 
 Identify who uses this screen, what they need to decide or do, and how often. Check the brief, real content, nearby screens, and existing design system. Start with simple changes that have the most impact on the main task.
 
+Before choosing a layout, ask what people need to read together, compare or find again. Check whether those relationships stay clear when the content, screen size or task changes.
+
 For a new screen, redesign, or responsive layout review, use [Composition and typography](references/composition-and-typography.md) to choose a visual direction and check which information remains visible. For palette, contrast, or theme work, use [Colour and perception](references/colour-and-perception.md).
 
-Use the examples as starting points. Choose solutions that fit the task. When you can render the interface, try the main task at representative sizes and refine the weakest step.
+Use the examples as starting points. Choose solutions that fit the task.
+
+## Creative freedom
+
+When the brief leaves the visual direction open, consider two contrasting compositions before choosing one. Give the screen a recognisable character drawn from its subject. Let typography carry some of that character through scale, weight, rhythm or an expressive headline break. Keep controls and working text easy to read. Preserve a bold choice when it helps the design feel specific to this product, and drop decoration that competes with the task.
+
+## Second design pass
+
+Once the interface is complete, inspect the rendered design at representative screen sizes and try the main task. Critique the composition, hierarchy, typography, use of space and usability. Preserve what works and refine the weakest aspects. Render the result again and check that the changes help without introducing new problems.
 
 ## Platform key
 
@@ -50,11 +60,11 @@ Check these first on every relevant screen. Resolve barriers to completing the m
 | **Semantic colours** | Use consistent colour roles for actions, warnings, errors, and success across the product. | All |
 | **Colour independence** | Pair colour with labels, shapes, or icons so status and selection remain clear without colour. | All |
 | **Colour vision accessibility** | Check which colours users may confuse. Vary lightness or add patterns to keep categories distinct. | All |
-| **Figure–ground perception** | Separate active controls and dialogs from surrounding content with spacing, boundaries, or contrast. | All |
+| **Figure–ground perception** | Keep the subject, text and active controls distinct from their surroundings. Check what competes for attention as backgrounds or states change. | All |
 | **Accessible names** | Include the visible label in the accessible name, in the same order. Give icon-only controls an action name. | All |
 | **Reduced motion** | Respect reduced motion preferences. Replace unnecessary movement with clear, stable cues for state changes. | All |
 | **Keyboard navigation** | Support a logical keyboard path through the task. Let users operate and exit controls without getting trapped. | Desktop, Web-Any |
-| **Focus management** | Follow the task through opening, editing, failure, and return. Keep the next action reachable when a control disappears or becomes disabled. | All |
+| **Focus management** | When a user opens an editor, make its controls the next keyboard stop. On close or failure, keep focus on a useful next action. | All |
 | **Visible focus** | Give focus a distinct visual marker. Keep the focused control clear of sticky bars and overlays. | Desktop, Web-Any |
 | **Touch targets** | Give small icons generous tap areas. Separate adjacent targets to prevent accidental taps. | Web-Mobile, Mobile App |
 | **Error prevention** | Catch invalid input early, protect unsaved work, and prevent duplicate submissions. | All |
@@ -78,6 +88,9 @@ Consider these during design. Apply them where they make the task clearer, easie
 | **Choice architecture** | Make trade-offs clear. Present alternatives fairly through labels, ordering, and defaults. | All |
 | **Hick’s law** | Group similar choices by intent and keep options easy to compare side by side. | All |
 | **Art direction** | Choose a visual character that suits the audience and brand. Carry it through type, imagery, colour, and spacing. | All |
+| **Visual cohesion** | Make the interface feel deliberately composed. Repeat visual cues across related areas so people can see how the parts fit together. | All |
+| **Spatial efficiency** | Use space for the task. Keep useful comparisons in view and leave breathing room where it helps people read or focus. | All |
+| **Design intentionality** | Give each visual choice a purpose. Keep details that clarify meaning, guide attention or express the product’s character. | All |
 | **Distinctive design** | Draw a recognisable detail from the product itself, such as a route line that also shows progress. Keep familiar controls predictable. | All |
 | **Visual salience** | Draw attention to the most relevant change or exception. Tone down competing decoration. | All |
 | **Preattentive processing** | Use a distinct shape, size, or colour to make exceptions visible at a glance. | All |
@@ -87,12 +100,12 @@ Consider these during design. Apply them where they make the task clearer, easie
 | **Line length** | Limit the width of prose for comfortable reading. Give comparisons and working surfaces the width they need. | All |
 | **Numeric typography** | Use tabular figures for values that change or line up in columns. Keep units easy to associate with each value. | All |
 | **Proportion and scale** | Size controls and content in proportion to their importance and the available space. | All |
-| **Proximity** | Use smaller gaps within a group and larger gaps between groups. Check the relationships again after wrapping. | All |
+| **Gestalt proximity** | Use relative spacing to show what belongs together. Check whether wrapping makes unrelated elements look connected. | All |
 | **Visual rhythm** | Repeat spacing and type patterns so users can scan rows and sections predictably. | All |
 | **Alignment** | Align related edges and text baselines. Line up comparable figures by place value. | All |
 | **Optical alignment** | Adjust irregular shapes such as play icons until they look centred inside their controls. | All |
 | **Gestalt principles** | Use proximity and similarity to show relationships. Use continuous lines or alignment to guide scanning. | All |
-| **Visual grouping** | Place labels, actions, and errors close to the item they affect, even when the layout wraps. | All |
+| **Visual grouping** | Make it clear which details describe the same item and which item each action or message affects, even across separate areas. | All |
 | **Aesthetic–usability effect** | Test whether users can finish the task without hesitation or mistakes, even when the screen looks polished. | All |
 | **Affordance** | Support each action on the target device. Provide touch and keyboard access to controls revealed on hover. | All |
 | **Perceived affordance** | Make interactive elements look actionable. Avoid styling static content like buttons or links. | All |
@@ -104,10 +117,11 @@ Consider these during design. Apply them where they make the task clearer, easie
 | **Direct manipulation** | Let users move or edit items directly when useful. Offer another way to perform drag actions. | All |
 | **Interaction cost** | Remove unnecessary steps, reuse valid input, and calculate values users would otherwise work out by hand. | All |
 | **Fitts’s law** | Enlarge frequent targets and place them near the previous step to reduce pointer or finger travel. | All |
-| **Spatial consistency** | Keep recurring controls in predictable places across screens and state changes. | All |
+| **Spatial consistency** | Keep recurring controls predictable as content changes. When the layout adapts, preserve the cues people use to find them again. | All |
 | **Feedforward** | Before users commit, show what will change, which items are affected, and any cost. | All |
 | **Microinteractions** | Show small state changes clearly. Add tactile cues where useful without delaying the next action. | All |
 | **Interaction continuity** | Preserve focus, cursor position, and active gestures while content updates in the background. | All |
+| **Save status** | When edits can be mistaken for saved work, distinguish drafts from saved changes. Show delays or failures where the user is editing. | All |
 | **Automatic reconnection** | Reconnect automatically after a drop. Preserve edits and show when the app is back in sync. | All |
 | **Silent retry** | Limit background retries to temporary failures and actions safe to repeat. Surface persistent failures. | All |
 | **Optimistic UI** | Show safe, reversible changes immediately. On failure, restore the prior state and explain what happened. | All |

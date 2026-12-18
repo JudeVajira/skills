@@ -28,6 +28,8 @@ Carry that choice into the details. A distinctive feature can be functional, suc
 
 ## Check type and space in the rendered screen
 
+Look at the desktop and phone layouts separately. What gives each one character at first glance? Check the balance of type, colour, imagery, and space at a small scale, then inspect line breaks, crops, and alignment at full size.
+
 - **At a glance**, check what draws attention first. Reduce the weight of competing headings, panels, or artwork if they obscure the task.
 - **At reading size**, try the longest meaningful label, a typical paragraph, and real values. Adjust the column width, line height, weight, or wrapping before reducing type size.
 - **On a wide screen**, check whether a narrow container hides useful comparisons. Give the work more room when it helps. Keep margins that protect focus or reading comfort.

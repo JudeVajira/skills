@@ -8,7 +8,7 @@ Three independent skills for designing interfaces and keeping repository guidanc
 | [agents-md-init](skills/agents-md-init/SKILL.md) | Create an initial `AGENTS.md` or reorganise an existing one around the actual repository. |
 | [repo-memory](skills/repo-memory/SKILL.md) | Keep project conventions, setup guidance, and links accurate as the code changes. Separate shared guidance from private notes. |
 
-In `smart-design`, check P0 first. Apply P1 where it improves the task. Consider P2 when the benefit justifies the effort and complexity.
+In `smart-design`, check P0 first. Apply P1 where it improves the task. Consider P2 when the benefit justifies the effort and complexity. After the first complete render, the skill calls for a second pass to review the layout and try the main task at representative screen sizes.
 
 ## Install
 
