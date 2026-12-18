@@ -1,0 +1,38 @@
+# Composition and typography
+
+## Match the screen to its job
+
+The same product can need different layouts. A traveller choosing a train needs departure times, changes, and fares side by side. A traveller boarding it needs the platform, time, and ticket within reach.
+
+| User goal | What to try |
+| --- | --- |
+| Scan or compare | Align the fields people compare. Keep identifiers and exceptions visible as the list scrolls. |
+| Edit or operate | Keep the working area, relevant context, and effect of an edit in view together. |
+| Complete a form | Group related questions. Place help, errors, and the next action near the input they concern. |
+| Read or learn | Bound the text column. Use margins, headings, and line spacing to make the next passage easy to find. |
+| Explore or choose | Give the product, work, or example enough space to show what makes it worth choosing. Keep the next step clear. |
+
+## Preserve the decision across screen sizes
+
+List the questions people need to answer at a glance. Check the same items on wide and narrow screens. For example, when comparing trains, can someone still see the fare, departure time, and number of changes together?
+
+Try a second line, shorter labels, or aligned values before hiding a field. Keep currency and units with their values. Reduce decorative images first. Keep images that people use to identify or compare items.
+
+When comparing layouts, check which facts each row shows and how many extra taps it takes to find missing ones. Count visible rows only after checking that both layouts support the same decision.
+
+## Choose a direction
+
+Use the existing identity where it works. When the brief leaves room, consider different ways to frame the actual content. A map can organise a walking guide around location. A sequence of landmarks can organise it around the next turn. Choose the relationship that helps this audience most.
+
+Carry that choice into the details. A distinctive feature can be functional, such as a timeline with intervals proportional to duration. If replacing every name and logo leaves a generic layout, look for a useful cue in the subject, data, or workflow. Preserve familiar interaction patterns.
+
+## Check type and space in the rendered screen
+
+- **At a glance**, check what draws attention first. Reduce the weight of competing headings, panels, or artwork if they obscure the task.
+- **At reading size**, try the longest meaningful label, a typical paragraph, and real values. Adjust the column width, line height, weight, or wrapping before reducing type size.
+- **On a wide screen**, check whether a narrow container hides useful comparisons. Give the work more room when it helps. Keep margins that protect focus or reading comfort.
+- **During an edit**, identify the facts people still need. If an overlay obscures them, try editing in place, showing details alongside the list, or repeating key values in the editor. Keep the selection clear.
+- **On a short screen**, try a more compact title or toolbar if it pushes useful work out of reach. Open the keyboard and trigger an error. Check that fixed controls leave the active field and its message readable.
+- **With little and lots of content**, check that groups still read as groups. Keep space for genuine state changes. Remove empty slots that have no purpose.
+
+Judge each change by what becomes easier to find, read, compare, or do. A higher count of visible items alone does not establish a better design.

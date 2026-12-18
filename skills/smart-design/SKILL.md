@@ -1,16 +1,16 @@
 ---
 name: smart-design
-description: Prioritise UI/UX improvements when designing, reviewing, or building desktop, web, and mobile interfaces. Focus on usability, colour, visual hierarchy, accessibility, and perceived performance.
+description: Design, build, or review desktop, web, and mobile interfaces. Match visual composition, information density, typography, colour, and interaction to the product, its users, and their task. Check accessibility and perceived performance.
 license: Apache-2.0
 ---
 
 # UI/UX priorities
 
-Start with simple changes that have the most impact on the main task.
+Identify who uses this screen, what they need to decide or do, and how often. Check the brief, real content, nearby screens, and existing design system. Start with simple changes that have the most impact on the main task.
 
-Use these principles to decide what users should be able to see, do, and recover from. The examples are illustrative and non-exhaustive. Draw on design, psychology, accessibility, and engineering to explore other solutions that fit the task, audience, and platform.
+For a new screen, redesign, or responsive layout review, use [Composition and typography](references/composition-and-typography.md) to choose a visual direction and check which information remains visible. For palette, contrast, or theme work, use [Colour and perception](references/colour-and-perception.md).
 
-When choosing a palette, reviewing contrast, or adapting a theme, use [Colour and perception](references/colour-and-perception.md).
+Use the examples as starting points. Choose solutions that fit the task. When you can render the interface, try the main task at representative sizes and refine the weakest step.
 
 ## Platform key
 
@@ -24,9 +24,16 @@ Use the target device and input method to refine these defaults. Check touch tar
 
 | Concept | What to consider | Platform |
 | --- | --- | --- |
+| **Product context** | Match the screen to the task. Frequent operators need quick comparisons. New users may need cues and room to decide. | All |
 | **Cognitive load** | Keep each step focused. Remove distractions, repeated decisions, and details users do not need yet. | All |
 | **Information hierarchy** | Lead with what users need to decide. Keep supporting details close to the action they inform. | All |
+| **Information completeness** | Identify the facts users need to decide or compare. Keep them visible together without opening each item. | All |
+| **Visual composition** | Arrange the main subject, supporting evidence, and controls in the order people use them. Recompose for narrow screens. | All |
+| **Information density** | Fit more useful information at a glance. Trim repetition and excess padding while preserving readable text and usable targets. | All |
+| **Responsive prioritisation** | As space narrows, regroup key fields and reduce decoration first. Move secondary details out of view only when the main task still works. | All |
+| **Negative space** | Use gaps to separate groups, direct attention, or limit line length. Reclaim space that forces needless scrolling or separates a control from its result. | All |
 | **Visual hierarchy** | Use size, position, and contrast to lead the eye from the key information to the next action. | All |
+| **Typography** | Choose a legible face and a clear scale for headings, labels, values, and prose. Test actual words, numbers, and line breaks. | All |
 | **Plain language** | Use familiar terms. Name actions by their outcome, such as “Save draft”. | All |
 | **Recognition over recall** | Show relevant options, previous choices, and reference values where users need them. | All |
 | **Intuitive iconography** | Use icon-only controls for familiar, unambiguous, low-risk actions. Give other actions visible labels. | All |
@@ -42,10 +49,10 @@ Use the target device and input method to refine these defaults. Check touch tar
 | **Colour independence** | Pair colour with labels, shapes, or icons so status and selection remain clear without colour. | All |
 | **Colour vision accessibility** | Check which colours users may confuse. Vary lightness or add patterns to keep categories distinct. | All |
 | **Figure–ground perception** | Separate active controls and dialogs from surrounding content with spacing, boundaries, or contrast. | All |
-| **Accessible names** | Name every control for assistive technologies. For icon-only buttons, describe the action the icon triggers. | All |
+| **Accessible names** | Include the visible label in the accessible name, in the same order. Give icon-only controls an action name. | All |
 | **Reduced motion** | Respect reduced motion preferences. Replace unnecessary movement with clear, stable cues for state changes. | All |
 | **Keyboard navigation** | Support a logical keyboard path through the task. Let users operate and exit controls without getting trapped. | Desktop, Web-Any |
-| **Focus management** | Move focus with the task. When a dialog closes, return focus to its opener or the next logical control. | All |
+| **Focus management** | Follow the task through opening, editing, failure, and return. Keep the next action reachable when a control disappears or becomes disabled. | All |
 | **Visible focus** | Give focus a distinct visual marker. Keep the focused control clear of sticky bars and overlays. | Desktop, Web-Any |
 | **Touch targets** | Give small icons generous tap areas. Separate adjacent targets to prevent accidental taps. | Web-Mobile, Mobile App |
 | **Error prevention** | Catch invalid input early, protect unsaved work, and prevent duplicate submissions. | All |
@@ -68,15 +75,17 @@ Consider these during design. Apply them where they make the task clearer, easie
 | **Progressive onboarding** | Introduce features when users first need them. Let experienced users skip or dismiss guidance. | All |
 | **Choice architecture** | Make trade-offs clear. Present alternatives fairly through labels, ordering, and defaults. | All |
 | **Hick’s law** | Group similar choices by intent and keep options easy to compare side by side. | All |
+| **Art direction** | Choose a visual character that suits the audience and brand. Carry it through type, imagery, colour, and spacing. | All |
+| **Distinctive design** | Draw a recognisable detail from the product itself, such as a route line that also shows progress. Keep familiar controls predictable. | All |
 | **Visual salience** | Draw attention to the most relevant change or exception. Tone down competing decoration. | All |
 | **Preattentive processing** | Use a distinct shape, size, or colour to make exceptions visible at a glance. | All |
 | **Visual weight** | Reduce the size, density, or contrast of secondary elements that overpower the main task. | All |
 | **Accent colour hierarchy** | Reserve strong accents for priority actions and states. Use quieter treatments for secondary elements. | All |
 | **Theme adaptation** | Preserve emphasis, status meanings, and surface boundaries across light and dark themes. | All |
-| **Typography** | Use consistent sizes and weights to distinguish headings, labels, and body text. | All |
+| **Line length** | Limit the width of prose for comfortable reading. Give comparisons and working surfaces the width they need. | All |
+| **Numeric typography** | Use tabular figures for values that change or line up in columns. Keep units easy to associate with each value. | All |
 | **Proportion and scale** | Size controls and content in proportion to their importance and the available space. | All |
-| **Spacing** | Keep related elements closer together than unrelated ones. | All |
-| **Negative space** | Leave room around key content without pushing related actions or comparisons out of view. | All |
+| **Proximity** | Use smaller gaps within a group and larger gaps between groups. Check the relationships again after wrapping. | All |
 | **Visual rhythm** | Repeat spacing and type patterns so users can scan rows and sections predictably. | All |
 | **Alignment** | Align related edges and text baselines. Line up comparable figures by place value. | All |
 | **Optical alignment** | Adjust irregular shapes such as play icons until they look centred inside their controls. | All |

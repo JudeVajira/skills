@@ -4,7 +4,7 @@ Three independent skills for designing interfaces and keeping repository guidanc
 
 | Skill | When to use it |
 | --- | --- |
-| [smart-design](skills/smart-design/SKILL.md) | Design or review a desktop, web, or mobile interface. Prioritise the main task, accessibility, and feedback. Includes a [colour and contrast guide](skills/smart-design/references/colour-and-perception.md). |
+| [smart-design](skills/smart-design/SKILL.md) | Design or review desktop, web, and mobile interfaces. Match the layout and visual direction to the task. Check accessibility and feedback. Includes guides to [composition and typography](skills/smart-design/references/composition-and-typography.md) and [colour and contrast](skills/smart-design/references/colour-and-perception.md). |
 | [agents-md-init](skills/agents-md-init/SKILL.md) | Create an initial `AGENTS.md` or reorganise an existing one around the actual repository. |
 | [repo-memory](skills/repo-memory/SKILL.md) | Keep project conventions, setup guidance, and links accurate as the code changes. Separate shared guidance from private notes. |
 
@@ -42,6 +42,7 @@ Omit `-g` for project scope. Each skill includes its own references and needs no
 
 ## Try it in Codex
 
+- `$smart-design Review this inventory screen. Which fields should staff be able to compare without scrolling? Keep it readable on a phone.`
 - `$smart-design Review the checkout on a phone. What happens if I tap Pay twice during a slow connection?`
 - `$agents-md-init Inspect this repository and create a concise AGENTS.md. Link to existing setup instructions.`
 - `$repo-memory Check the project guidance against the new test commands. Fix stale instructions and keep private notes local.`
