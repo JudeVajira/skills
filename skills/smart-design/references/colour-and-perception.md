@@ -2,7 +2,7 @@
 
 Start with the product's existing palette. Choose surface and text colours together, then assign accents and status colours. Check each pairing in the actual interface, including focus, selection, and error states.
 
-## Contrast checks
+## P0
 
 For web interfaces, use [WCAG 2.2 AA text contrast](https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html) and [non-text contrast](https://www.w3.org/WAI/WCAG22/Understanding/non-text-contrast.html).
 
@@ -14,7 +14,9 @@ For web interfaces, use [WCAG 2.2 AA text contrast](https://www.w3.org/WAI/WCAG2
 
 Check the rendered colours in each supported theme. Pair colour with a [second visual cue](https://www.w3.org/WAI/WCAG22/Understanding/use-of-color.html), such as a label or icon, when it conveys meaning.
 
-## Important
+## P1
+
+Apply these when they make colour choices clearer or more consistent across the interface.
 
 | Concept | What to consider | Platform |
 | --- | --- | --- |
@@ -26,7 +28,7 @@ Check the rendered colours in each supported theme. Pair colour with a [second v
 | **Colour temperature** | Compare warm and cool tones in context. Choose a balance that fits the intended mood. | All |
 | **Colour psychology** | Check colour associations against the audience, culture, and task before relying on them. | All |
 
-## Optional
+## P2
 
 Use these as starting points when they suit the product. Give readability and meaning priority.
 

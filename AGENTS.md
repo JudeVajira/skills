@@ -16,7 +16,7 @@ This file covers packaging, privacy, and checks across the repository. There are
 
 - Keep one installable folder per skill under `skills/`. Match the frontmatter name to the folder. Put required references inside that folder and use relative Markdown links.
 - `agents-md-init` handles setup. `repo-memory` is an optional companion for maintenance. Refer to companion skills by name so a single installation still works.
-- In `smart-design`, keep one concept per row under its priority heading. Preserve the platform column. Describe the desired behaviour concisely and leave room for other solutions.
+- In `smart-design`, use P0, P1, and P2 in order of decreasing priority. Keep one concept per row and preserve the platform column. Describe the desired behaviour concisely and leave room for other solutions.
 - Keep visual guidance specific to the task and audience. When comparing layouts, check which facts remain visible and how many actions users need to retrieve them. Keep examples in the composition guide and avoid fixed density targets.
 - Use public, generic examples. Check every file for private project names, personal details, local paths, and credentials before publishing. Keep private guidance outside the tracked files.
 - Run the checks in the README and review the staged diff. Use `--list` to verify discovery without installing.

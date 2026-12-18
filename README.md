@@ -8,6 +8,8 @@ Three independent skills for designing interfaces and keeping repository guidanc
 | [agents-md-init](skills/agents-md-init/SKILL.md) | Create an initial `AGENTS.md` or reorganise an existing one around the actual repository. |
 | [repo-memory](skills/repo-memory/SKILL.md) | Keep project conventions, setup guidance, and links accurate as the code changes. Separate shared guidance from private notes. |
 
+In `smart-design`, check P0 first. Apply P1 where it improves the task. Consider P2 when the benefit justifies the effort and complexity.
+
 ## Install
 
 Use [Node.js with npm](https://nodejs.org/) and Git. Run the [Skills CLI](https://github.com/vercel-labs/skills/blob/main/docs/commands.md) from the project where you want to use the skill.

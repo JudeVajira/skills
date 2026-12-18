@@ -20,7 +20,9 @@ Use the examples as starting points. Choose solutions that fit the task. When yo
 
 Use the target device and input method to refine these defaults. Check touch targets and reach on touchscreen desktops, keyboard access on mobile devices with keyboards, and one-handed use on phones.
 
-## 1. Essential
+## P0
+
+Check these first on every relevant screen. Resolve barriers to completing the main task before adding refinements.
 
 | Concept | What to consider | Platform |
 | --- | --- | --- |
@@ -65,7 +67,7 @@ Use the target device and input method to refine these defaults. Check touch tar
 | **Layout stability** | Reserve space for incoming content. Keep updates from moving controls under a pointer or finger. | All |
 | **Responsive layout** | Reflow content and keep key actions reachable as windows resize, screens rotate, or the keyboard opens. | All |
 
-## 2. Important
+## P1
 
 Consider these during design. Apply them where they make the task clearer, easier, or more responsive.
 
@@ -120,7 +122,7 @@ Consider these during design. Apply them where they make the task clearer, easie
 | **Units** | Show units, currencies, and time zones beside values wherever ambiguity could affect a decision. | All |
 | **Precision** | Show enough detail for the decision. Avoid rounding away important differences or implying false accuracy. | All |
 
-## 3. Optional
+## P2
 
 Consider these only after simpler fixes are in place and the likely benefit justifies both the effort and the added complexity.
 
