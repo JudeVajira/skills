@@ -20,7 +20,7 @@ When the brief leaves the visual direction open, consider two contrasting compos
 
 ## Motion and responsiveness
 
-Consider how the screen first appears, how it responds to input and how it shows changes in data. Let controls respond at once. Use motion to show magnitude, connect an action to its result or draw attention to a new warning. Match the emphasis to the urgency and keep frequent actions subtle. Keep text readable and controls available throughout. Use [Motion and interaction](references/motion-and-interaction.md) to choose and test these cues.
+Consider the first view, user input and data updates. Let controls respond at once. Use motion to show magnitude, connect an action to its result or draw attention to a new warning. Coordinate nearby changes so the main action stays clear. Match the emphasis to the urgency and keep frequent actions subtle. Keep text readable and controls available throughout. Use [Motion and interaction](references/motion-and-interaction.md) to choose and test these cues.
 
 When refining controls, lists or transitions, consult [Interaction patterns](references/interaction-patterns.md). Look for opportunities to make familiar actions feel carefully crafted. Choose or adapt a pattern only when it improves the task. Preserve the product’s character and feel free to devise a better solution.
 
@@ -78,8 +78,8 @@ Check these first on every relevant screen. Resolve barriers to completing the m
 | **Error prevention** | Catch invalid input early, protect unsaved work, and prevent duplicate submissions. | All |
 | **Sensible defaults** | Preselect common, low-risk choices. Leave consequential decisions to the user. | All |
 | **User control** | Let users pause, cancel, or go back where possible. Warn before discarding their work. | All |
-| **Perceived latency** | Respond immediately to taps, clicks, and keystrokes. Clearly show loading, progress, and completion. | All |
-| **Immediate feedback** | Acknowledge a press at the control immediately. Confirm success only when the outcome is known. | All |
+| **Perceived latency** | Respond to input at once. Show loading, progress and completion. Investigate silent waits near 400 ms (Doherty threshold). | All |
+| **Immediate feedback** | Acknowledge taps, clicks and keystrokes immediately at the control. Confirm success only when the outcome is known. | All |
 | **System status** | Keep pending work visible. Show the outcome and what the user can do next if something fails. | All |
 | **Context preservation** | Restore relevant filters, selections, scroll position, and unfinished edits when users return. | All |
 | **Layout stability** | Reserve space for incoming content. Keep updates from moving controls under a pointer or finger. | All |
@@ -95,6 +95,9 @@ Consider these during design. Apply them where they make the task clearer, easie
 | **Progressive onboarding** | Introduce features when users first need them. Let experienced users skip or dismiss guidance. | All |
 | **Choice architecture** | Make trade-offs clear. Present alternatives fairly through labels, ordering, and defaults. | All |
 | **Hick’s law** | Group similar choices by intent and keep options easy to compare side by side. | All |
+| **Chunking** | Split long values or steps into groups people can remember (Miller’s law). Let the task determine group size. | All |
+| **Jakob’s law** | Check how people do the same task in familiar products. Preserve the steps and outcomes they expect. | All |
+| **Postel’s law** | Accept equivalent inputs, such as phone numbers with or without spaces. Ask for clarification when a value is ambiguous. | All |
 | **Art direction** | Choose a visual character that suits the audience and brand. Carry it through type, imagery, colour, and spacing. | All |
 | **Visual cohesion** | Make the interface feel deliberately composed. Repeat visual cues across related areas so people can see how the parts fit together. | All |
 | **Spatial efficiency** | Use space for the task. Keep useful comparisons in view and leave breathing room where it helps people read or focus. | All |

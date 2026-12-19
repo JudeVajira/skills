@@ -15,7 +15,7 @@ Check how the layout changes the interaction. A wide view might need a brief hig
 | **Entrance animation** | Introduce the focal element as the view opens. Skip repeated entrances when users return to the same state. | All |
 | **Animated data visualisation** | Let a bar fill or a gauge settle to show magnitude. Display the actual value immediately. | All |
 | **Value interpolation** | On updates, move from the current position to the latest value. Avoid restarting from zero. | All |
-| **Attentional cues** | Direct the eye to the change that matters most. Keep unrelated elements still. | All |
+| **Staging** | Use position, contrast and motion as attentional cues. Give the main change a clear focus and keep unrelated elements still. | All |
 | **Change highlighting** | Briefly emphasise an updated value without shifting the surrounding content. | All |
 | **Threshold-based feedback** | Use the actual data and configured threshold to trigger a warning, independent of animation progress. | All |
 | **Urgency signalling** | Match emphasis to severity. Keep a clear label and any corrective action visible while the warning applies. | All |
@@ -32,8 +32,11 @@ For example, a capacity meter could show “67% used” immediately while the ba
 | **Origin-aware animation** | Connect a menu or panel to the control that opened it through position and direction. | All |
 | **Layout animation** | Help users track items as a list changes. Keep active targets and the reading position stable. | All |
 | **Readability during transitions** | Keep important labels, values and headings legible. Avoid clipping text or overlapping outgoing and incoming words. | All |
-| **Easing** | Let a surface respond promptly and slow as it settles. Keep a dragged object under the finger or pointer. | All |
+| **Anticipation** | Hint at the next movement as input begins. For example, let an item lift on press without delaying the drag. | All |
+| **Easing** | Try slow in and slow out between resting positions. Keep dragged objects directly under the pointer or finger. | All |
 | **Motion choreography** | Keep related content in sync. For example, change a caption with its image so it never describes the wrong subject. | All |
+| **Secondary action** | Let a supporting change reinforce the main action. A total can update quietly as the user checks an item. | All |
+| **Follow-through** | Let related elements settle just after the main movement ends. Keep the next action available throughout. | All |
 | **Motion consistency** | Reuse timing and direction for similar actions. Make forward and reverse transitions feel related. | All |
 | **Interaction frequency** | Try the action several times in a row. Shorten or remove movement that gets in the way. | All |
 | **Motion performance** | Check for stutter, late image swaps and layout jumps with realistic content. Keep input responsive under load. | All |
@@ -48,6 +51,9 @@ For example, a capacity meter could show “67% used” immediately while the ba
 | **Progressive reveal** | Reveal related details in a useful order. Keep essential information and actions available from the start. | All |
 | **Animated counters** | Count towards a total when the change itself matters. Show exact figures immediately when people need to compare or act on them. | All |
 | **Spring physics** | Give a dragged or released object a sense of weight. Limit overshoot near reading and input areas. | All |
+| **Squash and stretch** | Briefly compress or stretch a shape to suggest pressure or release. Keep labels and hit areas stable. | All |
+| **Motion arcs** | Try a shallow curve when it helps users track an item moving to a new location after release. | All |
+| **Exaggeration** | Amplify a subtle change that users might miss. Keep data values, proportions and urgency accurate. | All |
 | **Shared element transitions** | Carry a recognisable item between views, such as a thumbnail opening into a photograph. | All |
 | **Staggered animation** | Sequence a few related elements to suggest order. Keep all controls ready for use. | All |
 | **Morphing** | Transform a familiar shape when the same control changes function or state. | All |
@@ -61,6 +67,7 @@ For example, a capacity meter could show “67% used” immediately while the ba
 
 - For threshold alerts, test an active warning on first load, changes in both directions and a refresh with unchanged data. Check that the warning appears, persists and clears at the right times without repeated pulses.
 - Watch the whole action, including the return path. Check that the selection, focus and scroll position stay where the user expects.
+- For complex transitions, use pose-to-pose planning. Check that the object stays recognisable at the start, at key intermediate states and at the end.
 - Check the control while pressed and after release. Keep the new state visible through any tap highlight. Leave a clear confirmation after the movement ends.
 - Try rapid input during a transition. The final state must reflect the accepted actions, even if an effect stops early.
 - Try slow loading and failure where relevant. Show the press immediately and reserve confirmation for a known result.

@@ -1,14 +1,15 @@
 ---
 type: research
 title: Skill packaging, discovery, and design workflows
-description: Sources for SKILL.md metadata, CLI installation, optional companion skills, and smart-design comparisons.
+description: Sources for SKILL.md metadata, CLI installation, optional companion skills, smart-design comparisons, UX principles and motion.
 scope: skills/
 status: active
 especially_when:
   - A skill is missing from the CLI list.
   - A reference works in a clone but fails after a single-skill installation.
   - Reviewing how design skills choose a layout for a specific product.
-tags: [agent-skills, npx, CLI, discovery, references, smart-design, art-direction]
+  - Checking named UX principles, response times or animation techniques.
+tags: [agent-skills, npx, CLI, discovery, references, smart-design, art-direction, motion, latency]
 ---
 
 # Skill packaging, discovery, and design workflows
@@ -27,3 +28,8 @@ Keep each skill usable by itself. Name optional companions in the instructions a
 | [Matt Pocock's setup guidance](https://github.com/mattpocock/skills/blob/main/skills/engineering/implement-spec/SKILL.md) | A skill can direct users to a named companion for setup. | 2026-12-18 07:47 |
 | [Taste Skill 2.6](https://github.com/Leonxlnx/taste-skill/blob/bada7b70eb0c0f0d59ebfeac5c3022d54646b0eb/skills/taste-skill/SKILL.md) | Separates dashboard tasks from public sites, selects a visual direction from the brief, and checks the result in a browser. | 2026-12-18 10:03 |
 | [Taste workspaces](https://github.com/Leonxlnx/taste-skill/blob/bada7b70eb0c0f0d59ebfeac5c3022d54646b0eb/skills/taste-skill/subskills/workspace/SKILL.md) and [operations](https://github.com/Leonxlnx/taste-skill/blob/bada7b70eb0c0f0d59ebfeac5c3022d54646b0eb/skills/taste-skill/subskills/operations/SKILL.md) | Editor and workflow guidance covers draft visibility, rejected saves, and returning keyboard focus. | 2026-12-18 10:03 |
+| [Doherty threshold](https://lawsofux.com/doherty-threshold/) | Use roughly 400 ms as a cue to investigate gaps in feedback. Acknowledge input immediately. | 2026-12-19 05:12 |
+| [Miller’s law](https://lawsofux.com/millers-law/) | Group information by meaning. Avoid fixed limits on menu or group size. | 2026-12-19 05:12 |
+| [Jakob’s law](https://lawsofux.com/jakobs-law/) | Familiar products shape expectations about workflows and controls. | 2026-12-19 05:12 |
+| [Postel’s law](https://lawsofux.com/postels-law/) | Accept equivalent input formats and clarify ambiguous values. | 2026-12-19 05:12 |
+| [Principles of Traditional Animation Applied to 3D Computer Animation](https://philipclaude.github.io/csci461f25/papers/Lasseter_1987_Principles_of_traditional_animation.pdf) | Animation vocabulary for staging, easing and secondary movement. Adapt it to responsive controls and direct manipulation. | 2026-12-19 05:12 |
