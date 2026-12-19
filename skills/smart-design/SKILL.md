@@ -22,6 +22,8 @@ When the brief leaves the visual direction open, consider two contrasting compos
 
 Consider how the screen first appears, how it responds to input and how it shows changes in data. Let controls respond at once. Use motion to show magnitude, connect an action to its result or draw attention to a new warning. Match the emphasis to the urgency and keep frequent actions subtle. Keep text readable and controls available throughout. Use [Motion and interaction](references/motion-and-interaction.md) to choose and test these cues.
 
+When refining controls, lists or transitions, consult [Interaction patterns](references/interaction-patterns.md). Look for opportunities to make familiar actions feel carefully crafted. Choose or adapt a pattern only when it improves the task. Preserve the product’s character and feel free to devise a better solution.
+
 ## Second design pass
 
 Once the interface is complete, inspect the rendered design at representative screen sizes and try the main task. Critique the composition, hierarchy, typography, use of space and usability.

@@ -10,6 +10,8 @@ Three independent skills for designing interfaces and keeping repository guidanc
 
 In `smart-design`, check P0 first. Apply P1 where it improves the task. Consider P2 when the benefit justifies the effort and complexity. The second design pass covers the layout and main task at representative screen sizes. For interactive screens, it also checks transitions, rapid input and reduced motion.
 
+The [interaction patterns guide](skills/smart-design/references/interaction-patterns.md) gives 17 examples for controls, lists and transitions. Choose the ones that help users follow an action, such as seeing where a removed row returns after Undo.
+
 ## Install
 
 Use [Node.js with npm](https://nodejs.org/) and Git. Run the [Skills CLI](https://github.com/vercel-labs/skills/blob/main/docs/commands.md) from the project where you want to use the skill.
