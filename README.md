@@ -2,6 +2,8 @@
 
 Three independent skills for designing interfaces and keeping repository guidance useful. Install just the skills you need.
 
+[Codex](#try-it-in-codex) · [Claude Code CLI and Desktop](#claude-code-cli-and-desktop) · [Claude Chat and Cowork](#claude-chat-and-cowork) · [Updates](#update-installed-skills)
+
 | Skill | When to use it |
 | --- | --- |
 | [smart-design](skills/smart-design/SKILL.md) | Design or review desktop, web, and mobile interfaces. Match the layout and visual direction to the task. Check accessibility and feedback. Includes guides to [composition and typography](skills/smart-design/references/composition-and-typography.md), [colour and contrast](skills/smart-design/references/colour-and-perception.md), and [motion and interaction](skills/smart-design/references/motion-and-interaction.md). |
@@ -12,9 +14,9 @@ In `smart-design`, check P0 first. Apply P1 where it improves the task. Consider
 
 The [interaction patterns guide](skills/smart-design/references/interaction-patterns.md) gives 17 examples for controls, lists and transitions. Choose the ones that help users follow an action, such as seeing where a removed row returns after Undo.
 
-## Install
+## Install with the Skills CLI
 
-Use [Node.js with npm](https://nodejs.org/) and Git. Run the [Skills CLI](https://github.com/vercel-labs/skills/blob/main/docs/commands.md) from the project where you want to use the skill.
+For Codex and Claude Code, use [Node.js with npm](https://nodejs.org/) and Git. Run the [Skills CLI](https://github.com/vercel-labs/skills/blob/main/docs/commands.md) in your project directory. Each skill includes its references and needs no build step.
 
 Preview the available skills without installing them.
 
@@ -36,15 +38,15 @@ For repository setup and ongoing maintenance, install the two companion skills t
 npx skills add JudeVajira/skills --skill agents-md-init repo-memory
 ```
 
-To make all three available to Codex across projects, run this command instead.
+## Try it in Codex
+
+To make all three skills available across projects, run this command in your terminal. Omit `-g` for the current project only.
 
 ```sh
 npx skills add JudeVajira/skills --skill smart-design agents-md-init repo-memory -a codex -g
 ```
 
-Omit `-g` for project scope. Each skill includes its own references and needs no build step.
-
-## Try it in Codex
+In Codex, type `$` to select a skill and describe your task.
 
 - `$smart-design Review this inventory screen. Which fields should staff be able to compare without scrolling? Keep it readable on a phone.`
 - `$smart-design Make filtering this list feel responsive. Check what happens when I change filters quickly or turn on reduced motion.`
@@ -52,6 +54,49 @@ Omit `-g` for project scope. Each skill includes its own references and needs no
 - `$smart-design Review the checkout on a phone. What happens if I tap Pay twice during a slow connection?`
 - `$agents-md-init Inspect this repository and create a concise AGENTS.md. Link to existing setup instructions.`
 - `$repo-memory Check the project guidance against the new test commands. Fix stale instructions and keep private notes local.`
+
+## Claude Code CLI and Desktop
+
+One install covers the Claude Code CLI and [local sessions in Claude Desktop’s Code tab](https://code.claude.com/docs/en/desktop#use-skills). Run this in your terminal to install all three skills across projects.
+
+```sh
+npx skills add JudeVajira/skills --skill smart-design agents-md-init repo-memory -a claude-code -g
+```
+
+To install a single skill, keep only its name after `--skill`. Omit `-g` for the current project only. To install for both Codex and Claude Code, use `-a codex claude-code`.
+
+- **CLI** — Run `claude` in your project directory.
+- **Desktop** — Open **Code**, choose your project folder and select **Local** in the **Runs on** menu.
+
+Type `/` in the Claude prompt to find a skill. If a new skill is missing, run [`/reload-skills`](https://code.claude.com/docs/en/skills) in Claude Code.
+
+- `/smart-design Review the checkout on desktop and mobile. Can I still see the total when the keyboard opens?`
+- `/agents-md-init Inspect this repository and create a concise AGENTS.md with setup and test commands.`
+- `/repo-memory Compare the project guidance with the current build scripts and correct stale commands.`
+
+If `CLAUDE.md` and `AGENTS.md` are in the same folder, add `@AGENTS.md` on its own line in `CLAUDE.md` to [share instructions between the two tools](https://code.claude.com/docs/en/memory).
+
+## Claude Chat and Cowork
+
+Chat and Cowork use skills enabled on your Claude account. You can set these up without Node.js or Git.
+
+1. [Download this repository](https://github.com/JudeVajira/skills/archive/refs/heads/main.zip) and extract it.
+2. Open the `skills` directory. Zip each skill folder you want separately. For example, `smart-design.zip` should contain `smart-design/SKILL.md` and `smart-design/references/`.
+3. In [Claude Plugins](https://claude.ai/plugins), choose **Add → Upload plugin** and select the ZIP. If you see **Customize** instead, use **Customize → Skills → + → Create skill → Upload a skill**. [Anthropic’s upload guide](https://support.claude.com/en/articles/12512180-use-skills-in-claude) covers both menus.
+4. Enable the skill and start a new conversation. Attach a screenshot and try `Use smart-design to review this screen. What would make the next action easier to find?`
+
+For repository tasks, give Claude access to the relevant files. Use a local Code session if you want Claude to edit your checkout directly.
+
+## Update installed skills
+
+Check for updates, then update only the global installs from this repository.
+
+```sh
+npx skills check -g --source JudeVajira/skills
+npx skills update -g --source JudeVajira/skills
+```
+
+For project installs, run these commands from the project directory with `-p` in place of `-g`. For Chat and Cowork, upload a fresh ZIP when the skill changes.
 
 ## Validate a local copy
 

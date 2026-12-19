@@ -1,11 +1,12 @@
 ---
 type: research
 title: Skill packaging, discovery, and design workflows
-description: Sources for SKILL.md metadata, CLI installation, optional companion skills, smart-design comparisons, UX principles and motion.
+description: Sources for SKILL.md metadata, Codex and Claude installation, optional companion skills, smart-design comparisons, UX principles and motion.
 scope: skills/
 status: active
 especially_when:
   - A skill is missing from the CLI list.
+  - Distinguishing Claude Code local installs from Claude account uploads.
   - A reference works in a clone but fails after a single-skill installation.
   - Reviewing how design skills choose a layout for a specific product.
   - Checking named UX principles, response times or animation techniques.
@@ -22,7 +23,11 @@ Keep each skill usable by itself. Name optional companions in the instructions a
 | --- | --- | --- |
 | [Agent Skills specification](https://agentskills.io/specification) | Directory names, frontmatter, and bundled references. | 2026-12-18 07:43 |
 | [Skills CLI discovery](https://github.com/vercel-labs/skills/blob/main/docs/creating-skills.md) | The CLI searches the repository's `skills/` directory. | 2026-12-18 07:43 |
-| [Skills CLI commands](https://github.com/vercel-labs/skills/blob/main/docs/commands.md) | Selecting skills, targeting Codex, and checking discovery with `--list`. | 2026-12-18 07:43 |
+| [Skills CLI commands](https://github.com/vercel-labs/skills/blob/main/docs/commands.md) | Select skills and agents, preview with `--list`, and limit updates with `--source`. | 2026-12-19 13:23 |
+| [Claude Desktop](https://code.claude.com/docs/en/desktop#use-skills) | The Code tab uses local Claude Code skills when the session runs locally. | 2026-12-19 13:23 |
+| [Claude Code skills](https://code.claude.com/docs/en/skills) | Slash commands, reloading skills, and which skills Cowork and cloud sessions load. | 2026-12-19 13:23 |
+| [Claude project instructions](https://code.claude.com/docs/en/memory) | How `CLAUDE.md` and `AGENTS.md` interact and when an explicit import helps. | 2026-12-19 13:23 |
+| [Upload skills to Claude](https://support.claude.com/en/articles/12512180-use-skills-in-claude) | ZIP structure and account upload menus for Chat and Cowork. | 2026-12-19 13:23 |
 | [Cursor pstack](https://github.com/cursor/plugins/blob/main/pstack/skills/ketchup-video/SKILL.md) | A sibling link assumes the companion is present in the plugin. | 2026-12-18 07:47 |
 | [Addy Osmani's shared references](https://github.com/addyosmani/agent-skills/blob/main/scripts/sync-shared-references.js) | A pattern for distributing mandatory references with multiple skills. | 2026-12-18 07:47 |
 | [Matt Pocock's setup guidance](https://github.com/mattpocock/skills/blob/main/skills/engineering/implement-spec/SKILL.md) | A skill can direct users to a named companion for setup. | 2026-12-18 07:47 |
