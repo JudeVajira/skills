@@ -10,7 +10,9 @@ Three independent skills for designing interfaces and keeping repository guidanc
 | [agents-md-init](skills/agents-md-init/SKILL.md) | Create an initial `AGENTS.md` or reorganise an existing one around the actual repository. |
 | [repo-memory](skills/repo-memory/SKILL.md) | Keep project conventions, setup guidance, and links accurate as the code changes. Separate shared guidance from private notes. |
 
-In `smart-design`, check P0 first. Apply P1 where it improves the task. Consider P2 when the benefit justifies the effort and complexity. The second design pass covers the layout and main task at representative screen sizes. For interactive screens, it also checks transitions, rapid input and reduced motion.
+In `smart-design`, check P0 first. Apply P1 where it improves the task. Consider P2 when the benefit justifies the effort and complexity.
+
+The second design pass checks the layout and main task at representative screen sizes. Can people skim the copy, spot differences without relying on colour and find the next action? Inspect text and icon alignment at actual display size and with larger text. For interactive screens, the review also covers transitions, rapid input and reduced motion.
 
 The [interaction patterns guide](skills/smart-design/references/interaction-patterns.md) gives 17 examples for controls, lists and transitions. Choose the ones that help users follow an action, such as seeing where a removed row returns after Undo.
 

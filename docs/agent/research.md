@@ -38,3 +38,4 @@ Keep each skill usable by itself. Name optional companions in the instructions a
 | [Jakob’s law](https://lawsofux.com/jakobs-law/) | Familiar products shape expectations about workflows and controls. | 2026-12-19 05:12 |
 | [Postel’s law](https://lawsofux.com/postels-law/) | Accept equivalent input formats and clarify ambiguous values. | 2026-12-19 05:12 |
 | [Principles of Traditional Animation Applied to 3D Computer Animation](https://philipclaude.github.io/csci461f25/papers/Lasseter_1987_Principles_of_traditional_animation.pdf) | Animation vocabulary for staging, easing and secondary movement. Adapt it to responsive controls and direct manipulation. | 2026-12-19 05:12 |
+| [Lottie for Web](https://github.com/airbnb/lottie-web) and [animation markers](https://github.com/airbnb/lottie-web/wiki/Markers) | Named segments can connect an illustration to real task states. A still frame can preserve the same cue with reduced motion. | 2026-12-19 17:11 |

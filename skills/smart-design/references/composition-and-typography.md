@@ -20,11 +20,36 @@ Try a second line, shorter labels, or aligned values before hiding a field. Keep
 
 When comparing layouts, check which facts each row shows and how many extra taps it takes to find missing ones. Count visible rows only after checking that both layouts support the same decision.
 
+## P1 content design
+
+| Concept | What to consider | Platform |
+| --- | --- | --- |
+| **Front-loading** | Start headings and list items with the words that distinguish them. Check what remains visible when a line is cut short. | All |
+| **Microcopy** | Use short, specific labels and hints. For an error, say what the person can do next. | All |
+| **Inverted pyramid** | Lead a summary with the outcome. Follow with the reason and supporting detail in order of importance. | All |
+| **Self-evident design** | Use familiar controls and visible labels. Remove instructions that only describe how to operate the control. | All |
+| **Just-in-time guidance** | Show a constraint when it affects a choice. Explain consequences before the user commits. | All |
+| **Visual communication** | Show relationships with aligned values, diagrams or labelled icons when these are easier to scan than prose. Preserve the meaning for screen readers. | All |
+
+For a report filter, “End date (optional)” may be enough. For a recurring task, “Leave blank to repeat indefinitely” explains a consequence the label alone cannot convey.
+
 ## Choose a direction
 
 Use the existing identity where it works. When the brief leaves room, consider different ways to frame the actual content. A map can organise a walking guide around location. A sequence of landmarks can organise it around the next turn. Choose the relationship that helps this audience most.
 
 Carry that choice into the details. A distinctive feature can be functional, such as a timeline with intervals proportional to duration. If replacing every name and logo leaves a generic layout, look for a useful cue in the subject, data, or workflow. Preserve familiar interaction patterns.
+
+## P1 alignment and spacing
+
+| Concept | What to consider | Platform |
+| --- | --- | --- |
+| **Baseline alignment** | Give adjacent text a shared baseline when it reads as one line, even if the sizes or weights differ. | All |
+| **Icon-to-text alignment** | Centre inline symbols against the visible letterforms. Check arrows, chevrons and separators in the actual typeface. | All |
+| **Typographic metrics** | Compare x-height and cap height with the icon. Check how ascenders, descenders and line height affect the space above and below the text. | All |
+| **Optical spacing** | Compare the visible gaps around curved, angled and rectangular shapes. Adjust uneven gaps while keeping touch targets intact. | All |
+| **Pixel precision** | Inspect thin strokes, dividers and repeated edges at the target display scale. Correct unintended blur, gaps or shifts between states. | All |
+
+In “Draft → Published”, check where the arrow shaft sits relative to the middle of the letters. If it looks low, inspect the glyph, line height and any padding inside the icon before applying an offset. Verify the result at larger text sizes.
 
 ## Check type and space in the rendered screen
 

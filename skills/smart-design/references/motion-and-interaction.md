@@ -15,6 +15,7 @@ Check how the layout changes the interaction. A wide view might need a brief hig
 | **Entrance animation** | Introduce the focal element as the view opens. Skip repeated entrances when users return to the same state. | All |
 | **Animated data visualisation** | Let a bar fill or a gauge settle to show magnitude. Display the actual value immediately. | All |
 | **Value interpolation** | On updates, move from the current position to the latest value. Avoid restarting from zero. | All |
+| **State-driven animation** | Let the latest task state control playback. If a save fails, interrupt the pending animation and show the error immediately. | All |
 | **Staging** | Use position, contrast and motion as attentional cues. Give the main change a clear focus and keep unrelated elements still. | All |
 | **Change highlighting** | Briefly emphasise an updated value without shifting the surrounding content. | All |
 | **Threshold-based feedback** | Use the actual data and configured threshold to trigger a warning, independent of animation progress. | All |
@@ -30,6 +31,8 @@ For example, a capacity meter could show “67% used” immediately while the ba
 | --- | --- | --- |
 | **Spatial continuity** | Keep a visual anchor as users move between views. Make the return path easy to follow. | All |
 | **Origin-aware animation** | Connect a menu or panel to the control that opened it through position and direction. | All |
+| **Animated iconography** | Show what changed through the icon itself. A disclosure arrow can turn as its section opens and point back when it closes. | All |
+| **Expressive feedback** | Match the movement to the action. A dragged item might snap into a valid slot or gently spring back after a rejected drop. | All |
 | **Layout animation** | Help users track items as a list changes. Keep active targets and the reading position stable. | All |
 | **Readability during transitions** | Keep important labels, values and headings legible. Avoid clipping text or overlapping outgoing and incoming words. | All |
 | **Anticipation** | Hint at the next movement as input begins. For example, let an item lift on press without delaying the drag. | All |
@@ -59,9 +62,15 @@ For example, a capacity meter could show “67% used” immediately while the ba
 | **Morphing** | Transform a familiar shape when the same control changes function or state. | All |
 | **Haptic feedback** | Reinforce a meaningful threshold or outcome with a brief tactile cue where supported. | Mobile App |
 | **Ambient motion** | Use subtle movement when it supports the atmosphere or communicates activity. Keep reading areas calm. | All |
+| **Animated illustrations** | Use a short illustration to demonstrate a first step in onboarding or an empty state. Keep the action visible throughout. | All |
+| **Motion storytelling** | Show how one step leads to the next. Let people pause or revisit a sequence that explains a process. | All |
+| **Branded motion** | Give the product a recognisable rhythm. Carry a distinctive movement from a brand element into related interactions. | All |
+| **Animation assets** | Consider Lottie or a similar player for complex, reusable artwork when the visual benefit justifies the download and rendering cost. | All |
 | **Celebratory feedback** | Reserve expressive moments for meaningful milestones. Let users continue immediately. | All |
 | **Scroll-driven animation** | Tie a reveal to the reader’s progress where it helps tell the story. Keep content accessible at any scroll speed. | Web-Any, Mobile App |
 | **Parallax** | Use depth sparingly when layers help explain a scene. Provide a stable view with reduced motion. | All |
+
+Prefer built-in animation for simple effects such as a meter filling. For a layered illustration, named segments can link the artwork to task states. For example, loop the pending segment only while work continues and play the success segment once on confirmation.
 
 ## Check the experience
 
@@ -71,4 +80,5 @@ For example, a capacity meter could show “67% used” immediately while the ba
 - Check the control while pressed and after release. Keep the new state visible through any tap highlight. Leave a clear confirmation after the movement ends.
 - Try rapid input during a transition. The final state must reflect the accepted actions, even if an effect stops early.
 - Try slow loading and failure where relevant. Show the press immediately and reserve confirmation for a known result.
+- If an animation asset fails to load, check that people can still see the current state and complete the task.
 - With reduced motion, remove unnecessary travel, zoom and looping. Keep status, selection and feedback clear without relying on animation events.

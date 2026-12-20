@@ -1,6 +1,6 @@
 ---
 name: smart-design
-description: Design, build, or review desktop, web, and mobile interfaces. Match visual composition, information density, typography, colour, interaction, and motion to the product, its users, and their task. Check accessibility and perceived performance.
+description: Design, build, or review desktop, web, and mobile interfaces. Match visual composition, information density, typography, colour, interaction, and motion to the product, its users, and their task. Refine UI copy and check scannability, accessibility, and perceived performance.
 license: Apache-2.0
 ---
 
@@ -10,7 +10,7 @@ Identify who uses this screen, what they need to decide or do, and how often. Ch
 
 Before choosing a layout, ask what people need to read together, compare or find again. Check whether those relationships stay clear when the content, screen size or task changes.
 
-For a new screen, redesign, or responsive layout review, use [Composition and typography](references/composition-and-typography.md) to choose a visual direction and check which information remains visible. For palette, contrast, or theme work, use [Colour and perception](references/colour-and-perception.md).
+Use [Composition and typography](references/composition-and-typography.md) for new screens, redesigns, responsive layouts, UI copy and fine alignment. Use [Colour and perception](references/colour-and-perception.md) for palettes, contrast, themes and differences people need to spot at a glance.
 
 Use the examples as starting points. Choose solutions that fit the task.
 
@@ -20,13 +20,21 @@ When the brief leaves the visual direction open, consider two contrasting compos
 
 ## Motion and responsiveness
 
-Consider the first view, user input and data updates. Let controls respond at once. Use motion to show magnitude, connect an action to its result or draw attention to a new warning. Coordinate nearby changes so the main action stays clear. Match the emphasis to the urgency and keep frequent actions subtle. Keep text readable and controls available throughout. Use [Motion and interaction](references/motion-and-interaction.md) to choose and test these cues.
+Consider the first view, user input and data updates. Let controls respond at once. Use motion to show magnitude, connect an action to its result or draw attention to a new warning. Coordinate nearby changes so the main action stays clear. Match the emphasis to the urgency and keep frequent actions subtle. Keep text readable and controls available throughout.
+
+Look for moments where an animated icon or illustration could clarify a change or give the product character. Use [Motion and interaction](references/motion-and-interaction.md) to choose and test these cues.
 
 When refining controls, lists or transitions, consult [Interaction patterns](references/interaction-patterns.md). Look for opportunities to make familiar actions feel carefully crafted. Choose or adapt a pattern only when it improves the task. Preserve the product’s character and feel free to devise a better solution.
 
 ## Second design pass
 
-Once the interface is complete, inspect the rendered design at representative screen sizes and try the main task. Critique the composition, hierarchy, typography, use of space and usability.
+Once the interface is complete, inspect the rendered design at representative screen sizes.
+
+**Check content and visual clarity.** Scan the screen before reading the details. Can you find the key fact, spot what differs and identify the next action? Cut repeated explanations. Where comparisons require reading whole paragraphs, try short labels, aligned values, icons or colour. Check that key differences remain clear without colour.
+
+Try the main task. Critique the composition, hierarchy, typography, use of space and usability. Check that shorter copy still covers the facts and consequences people need to decide.
+
+**Inspect fine details at actual display size.** Compare text baselines, icon positions, padding and gaps across similar controls and rows. Check the optical centring and visual weight of symbols beside text. Recheck alignment when text grows or wraps.
 
 Watch the first view and subsequent updates at normal speed. Repeat a frequent action quickly, reverse it mid-transition where possible, and check the result with reduced motion. Preserve what works and refine the weakest aspects. Render the result again and check that the changes help without introducing new problems.
 
@@ -48,13 +56,18 @@ Check these first on every relevant screen. Resolve barriers to completing the m
 | **Cognitive load** | Keep each step focused. Remove distractions, repeated decisions, and details users do not need yet. | All |
 | **Information hierarchy** | Lead with what users need to decide. Keep supporting details close to the action they inform. | All |
 | **Information completeness** | Identify the facts users need to decide or compare. Keep them visible together without opening each item. | All |
+| **Scannability** | Use descriptive headings and short groups. Put comparable values in predictable positions across items. | All |
+| **Signal-to-noise ratio** | Remove competing badges, dividers and callouts that make the key fact harder to find. | All |
 | **Visual composition** | Arrange the main subject, supporting evidence, and controls in the order people use them. Recompose for narrow screens. | All |
 | **Information density** | Fit more useful information at a glance. Trim repetition and excess padding while preserving readable text and usable targets. | All |
 | **Responsive prioritisation** | As space narrows, regroup key fields and reduce decoration first. Move secondary details out of view only when the main task still works. | All |
 | **Negative space** | Use gaps to separate groups, direct attention, or limit line length. Reclaim space that forces needless scrolling or separates a control from its result. | All |
 | **Visual hierarchy** | Use size, position, and contrast to lead the eye from the key information to the next action. | All |
 | **Typography** | Choose a legible face and a clear scale for headings, labels, values, and prose. Test actual words, numbers, and line breaks. | All |
+| **Vertical alignment** | Align text, icons, indicators and controls within each row. When a label wraps, decide whether its icon belongs beside the first line or the whole block. | All |
 | **Plain language** | Use familiar terms. Name actions by their outcome, such as “Save draft”. | All |
+| **Content economy** | Shorten copy until each word helps people decide or act. Keep conditions, units and consequences clear. | All |
+| **Redundancy reduction** | Cut explanations that repeat a label or visible result. Repeat context where it prevents mistakes or a trip back to another screen. | All |
 | **Recognition over recall** | Show relevant options, previous choices, and reference values where users need them. | All |
 | **Intuitive iconography** | Use icon-only controls for familiar, unambiguous, low-risk actions. Give other actions visible labels. | All |
 | **Discoverability** | Make frequent actions visible. Offer a clear route to features hidden behind gestures or menus. | All |
@@ -65,7 +78,7 @@ Check these first on every relevant screen. Resolve barriers to completing the m
 | **Readability** | Keep lines easy to follow and text legible at normal and enlarged sizes. Prevent clipping and overlap. | All |
 | **Contrast** | Keep text, controls, and state changes distinct even over images or changing backgrounds. | All |
 | **Luminance contrast** | Measure contrast against the rendered background. Adjust each theme and state to meet the applicable threshold. | All |
-| **Semantic colours** | Use consistent colour roles for actions, warnings, errors, and success across the product. | All |
+| **Semantic colours** | Give actions, warnings, errors and successful outcomes distinct, consistent colour roles. Check that a shared accent does not mask an important difference. | All |
 | **Colour independence** | Pair colour with labels, shapes, or icons so status and selection remain clear without colour. | All |
 | **Colour vision accessibility** | Check which colours users may confuse. Vary lightness or add patterns to keep categories distinct. | All |
 | **Figure–ground perception** | Keep the subject, text and active controls distinct from their surroundings. Check what competes for attention as backgrounds or states change. | All |
@@ -104,8 +117,8 @@ Consider these during design. Apply them where they make the task clearer, easie
 | **Design intentionality** | Give each visual choice a purpose. Keep details that clarify meaning, guide attention or express the product’s character. | All |
 | **Distinctive design** | Draw a recognisable detail from the product itself, such as a route line that also shows progress. Keep familiar controls predictable. | All |
 | **Visual salience** | Draw attention to the most relevant change or exception. Tone down competing decoration. | All |
-| **Preattentive processing** | Use a distinct shape, size, or colour to make exceptions visible at a glance. | All |
-| **Visual weight** | Reduce the size, density, or contrast of secondary elements that overpower the main task. | All |
+| **Preattentive processing** | Use a shift in shape, size, position or colour to make an exception stand out before people read each label. | All |
+| **Visual weight balance** | Match icon size and stroke weight to nearby type. Reduce the size, density or contrast of secondary elements that overpower the main task. | All |
 | **Accent colour hierarchy** | Reserve strong accents for priority actions and states. Use quieter treatments for secondary elements. | All |
 | **Theme adaptation** | Preserve emphasis, status meanings, and surface boundaries across light and dark themes. | All |
 | **Line length** | Limit the width of prose for comfortable reading. Give comparisons and working surfaces the width they need. | All |
@@ -113,8 +126,8 @@ Consider these during design. Apply them where they make the task clearer, easie
 | **Proportion and scale** | Size controls and content in proportion to their importance and the available space. | All |
 | **Gestalt proximity** | Use relative spacing to show what belongs together. Check whether wrapping makes unrelated elements look connected. | All |
 | **Visual rhythm** | Repeat spacing and type patterns so users can scan rows and sections predictably. | All |
-| **Alignment** | Align related edges and text baselines. Line up comparable figures by place value. | All |
-| **Optical alignment** | Adjust irregular shapes such as play icons until they look centred inside their controls. | All |
+| **Alignment** | Align related edges across rows and columns. Line up comparable figures by place value. | All |
+| **Optical alignment** | Adjust the visible shape until it looks balanced within its bounds. An asymmetrical icon can look off-centre even when its box is centred. | All |
 | **Gestalt principles** | Use proximity and similarity to show relationships. Use continuous lines or alignment to guide scanning. | All |
 | **Visual grouping** | Make it clear which details describe the same item and which item each action or message affects, even across separate areas. | All |
 | **Aesthetic–usability effect** | Test whether users can finish the task without hesitation or mistakes, even when the screen looks polished. | All |
