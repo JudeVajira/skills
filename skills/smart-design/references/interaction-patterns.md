@@ -1,6 +1,6 @@
 # Interaction patterns
 
-Use these as examples for interactions the product already needs. Keep feedback immediate and leave the next action available.
+Adapt these examples to make actions clear, satisfying or playful. Keep feedback immediate and leave the next action available.
 
 ## P1
 
@@ -10,10 +10,10 @@ Use these as examples for interactions the product already needs. Keep feedback 
 | **Delete collapse** | Let the removed row recede as the gap closes. Preserve focus and make recovery easy. | All |
 | **Tab indicator glide** | Move the selection marker from its current position to the active tab. Update the content immediately. | All |
 | **Skeleton handoff** | Reveal ready content in the same space as its placeholders without a flash or layout jump. | All |
-| **Button-to-progress transition** | Keep the action in place as it shows real progress, then communicate the result. Avoid faking a wait. | All |
+| **Button-to-progress transition** | When work takes time, show progress in place. Use a waiting indicator if the amount is unknown. Skip the loading state for an instant result. | All |
 | **Origin-aware menus** | Let the menu open from the control that invoked it. Return focus there on dismissal. | All |
 | **Swipe actions** | Let a row follow the gesture to reveal actions. Provide a visible alternative and a way to cancel. | Web-Mobile, Mobile App |
-| **Animated confirmation** | Briefly draw a checkmark or settle a control into its confirmed state. Keep the result legible. | All |
+| **Animated confirmation** | Once the action succeeds, let a checkmark draw itself or a control settle into its final state. Keep the result legible. | All |
 | **Search expansion** | Let a compact search control expand into a focused field. Keep nearby controls predictable and preserve the query. | All |
 | **Automatic carousel** | Let the next visual glide or dissolve into view after a quiet interval. Keep Pause and navigation in reach. Follow the [playback guidance](motion-and-interaction.md#automatic-playback). | All |
 

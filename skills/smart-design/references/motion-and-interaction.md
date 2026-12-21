@@ -1,8 +1,8 @@
 # Motion and interaction
 
-Watch the first view, a common action and a change that happens without user input. Pick a focal movement that suits the product. Keep useful existing animation, including autoplay. If the scene feels busy, quiet the competing element first.
+Watch the first view, a common action and a change that happens without user input. Pick a focal movement that suits the product. Preserve useful autoplay and motion that gives the experience character. If the scene feels busy, quiet the competing element first.
 
-A settings switch might settle into place as the affected value updates. A photo story might carry an image into the reading view. Give each product its own pace.
+Give each product its own pace. In a photo editor, keep repeated adjustments quick and precise. Let the finished image expand into a preview that feels worth pausing over.
 
 Check how the layout changes the interaction. A wide view might need a brief highlight to connect a selection to a distant detail panel. On a phone, a transition into the detail view can help people retrace their steps. Choose the cue that makes the relationship clear.
 
@@ -13,10 +13,10 @@ Check how the layout changes the interaction. A wide view might need a brief hig
 | Concept | What to consider | Platform |
 | --- | --- | --- |
 | **Entrance animation** | Let a heading or image slide or fade into place on arrival. Settle quickly and keep the reading position steady through updates. | All |
-| **Animated data visualisation** | Let a bar fill or a gauge settle to show magnitude. Display the actual value immediately. | All |
+| **Animated data visualisation** | Let a bar fill or a gauge settle to show magnitude. Show the actual value immediately when people need it to decide or compare. | All |
 | **Value interpolation** | On updates, move from the current position to the latest value. Avoid restarting from zero. | All |
-| **State-driven animation** | Let the latest task state control playback. If a save fails, interrupt the pending animation and show the error immediately. | All |
-| **Staging** | Use position, contrast and motion as attentional cues. Give the main change a clear focus and keep unrelated elements still. | All |
+| **State-driven animation** | Keep a save pending through a safe retry. If the save ultimately fails, stop the pending animation and show the error immediately. | All |
+| **Staging** | Use position, contrast and motion to draw attention to the main change. Tone down any movement that competes with it. | All |
 | **Change highlighting** | Briefly emphasise an updated value without shifting the surrounding content. | All |
 | **Threshold-based feedback** | Use the actual data and configured threshold to trigger a warning, independent of animation progress. | All |
 | **Urgency signalling** | Match emphasis to severity. Keep a clear label and any corrective action visible while the warning applies. | All |
@@ -44,10 +44,13 @@ When someone requests reduced motion, start the carousel on a stable item and of
 
 | Concept | What to consider | Platform |
 | --- | --- | --- |
+| **Productive motion** | Keep routine actions quick and easy to follow. Let a selection marker glide as the new content appears immediately. | All |
+| **Expressive motion** | Give a focal moment a distinctive rhythm or flourish. Let the product’s personality come through without delaying input. | All |
+| **Physicality** | Suggest weight, resistance and momentum. Let a dragged object follow the hand, then use release speed to shape how it settles. | All |
 | **Spatial continuity** | Keep a visual anchor as users move between views. Make the return path easy to follow. | All |
 | **Origin-aware animation** | Connect a menu or panel to the control that opened it through position and direction. | All |
 | **Animated iconography** | Show what changed through the icon itself. A disclosure arrow can turn as its section opens and point back when it closes. | All |
-| **Expressive feedback** | Match the movement to the action. A dragged item might snap into a valid slot or gently spring back after a rejected drop. | All |
+| **Expressive feedback** | Match the response to the outcome. A dragged item might snap into a valid slot or gently spring back after a rejected drop. | All |
 | **Layout animation** | Help users track items as a list changes. Keep active targets and the reading position stable. | All |
 | **Readability during transitions** | Keep important labels, values and headings legible. Avoid clipping text or overlapping outgoing and incoming words. | All |
 | **Anticipation** | Hint at the next movement as input begins. For example, let an item lift on press without delaying the drag. | All |
@@ -63,8 +66,13 @@ When someone requests reduced motion, start the carousel on a stable item and of
 
 ## P2
 
+Choose effects that fit the subject and input device. Use hover effects when the device supports hover. Keep the cursor visible and targets steady. Make actions clear on touch and keyboard through press and focus feedback. Decorative effects can vary across devices.
+
 | Concept | What to consider | Platform |
 | --- | --- | --- |
+| **Proximity feedback** | Let the nearest edge of a control brighten as the pointer approaches. Keep the control recognisable at rest. | Desktop, Web-Desktop |
+| **Pointer-driven animation** | Let a soft light move across artwork with the pointer and fade on exit. Keep the effect behind the content and away from text. | Desktop, Web-Desktop |
+| **Cursor parallax** | Move foreground artwork slightly more than the background as the pointer travels. Anchor labels and controls. | Desktop, Web-Desktop |
 | **Pulsing animation** | A brief, gentle pulse can mark a new warning. Let it settle into a steady indicator. | All |
 | **Progressive reveal** | Reveal related details in a useful order. Keep essential information and actions available from the start. | All |
 | **Animated counters** | Count towards a total when the change itself matters. Show exact figures immediately when people need to compare or act on them. | All |
@@ -81,9 +89,9 @@ When someone requests reduced motion, start the carousel on a stable item and of
 | **Motion storytelling** | Show how one step leads to the next. Let people pause or revisit a sequence that explains a process. | All |
 | **Branded motion** | Give the product a recognisable rhythm. Carry a distinctive movement from a brand element into related interactions. | All |
 | **Animation assets** | Consider Lottie or a similar player for complex, reusable artwork when the visual benefit justifies the download and rendering cost. | All |
-| **Celebratory feedback** | Reserve expressive moments for meaningful milestones. Let users continue immediately. | All |
+| **Celebratory feedback** | Celebrate a meaningful milestone once the outcome is confirmed. Let people continue immediately. | All |
 | **Scroll-driven animation** | Tie a reveal to the reader’s progress where it helps tell the story. Keep content accessible at any scroll speed. | Web-Any, Mobile App |
-| **Parallax** | Let foreground and background travel at different rates to convey depth. Keep reading surfaces stable. | All |
+| **Parallax** | Let layers of an illustration scroll at different rates to convey depth. Keep reading surfaces stable. | All |
 
 Prefer built-in animation for simple effects such as a meter filling. For a layered illustration, named segments can link the artwork to task states. For example, loop the pending segment only while work continues and play the success segment once on confirmation.
 
@@ -92,9 +100,10 @@ Prefer built-in animation for simple effects such as a meter filling. For a laye
 - For threshold alerts, test an active warning on first load, changes in both directions and a refresh with unchanged data. Check that the warning appears, persists and clears at the right times without repeated pulses.
 - Watch the whole action, including the return path. Check that the selection, focus and scroll position stay where the user expects.
 - For complex transitions, use pose-to-pose planning. Check that the object stays recognisable at the start, at key intermediate states and at the end.
-- Check the control while pressed and after release. Keep the new state visible through any tap highlight. A switch settling into its new position can be enough confirmation.
+- Check the control while pressed and after release. A ripple acknowledges contact. A switch can show a new selection. If the change needs saving, confirm success only when the save completes.
+- Move the pointer across several targets, then leave the area. Check that effects settle, clicks land where expected and decorative surfaces still look distinct from controls. Try the same task with touch and keyboard.
 - Try rapid input during a transition. The final state must reflect the accepted actions, even if an effect stops early.
-- Try slow loading and failure where relevant. Show the press immediately and reserve confirmation for a known result.
+- Try slow loading and failure where relevant. Check that a delayed response cannot overwrite a newer choice or leave a misleading success cue.
 - If an animation asset fails to load, check that people can still see the current state and complete the task.
 - For autoplay, watch an unprompted advance. Try a quick scroll out of view and back. Pause, leave and return, then restart. Test keyboard entry, pointer hover and touch separately. Check that one interval advances one item.
 - Switch motion preferences while the view is open. Keep status, selection and feedback clear even if an animation never finishes.

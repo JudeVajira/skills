@@ -16,7 +16,7 @@ The same product can need different layouts. A traveller choosing a train needs 
 
 List the questions people need to answer at a glance. Check the same items on wide and narrow screens. For example, when comparing trains, can someone still see the fare, departure time, and number of changes together?
 
-Try a second line, shorter labels, or aligned values before hiding a field. Keep currency and units with their values. Reduce decorative images first. Keep images that people use to identify or compare items.
+Try a second line, shorter labels, or aligned values before hiding a field. Keep currency and units with their values. Crop or reposition artwork to keep its focal point and the facts people need in view.
 
 When comparing layouts, check which facts each row shows and how many extra taps it takes to find missing ones. Count visible rows only after checking that both layouts support the same decision.
 
@@ -62,4 +62,4 @@ Look at the desktop and phone layouts separately. What gives each one character 
 - **On a short screen**, try a more compact title or toolbar if it pushes useful work out of reach. Open the keyboard and trigger an error. Check that fixed controls leave the active field and its message readable.
 - **With little and lots of content**, check that groups still read as groups. Keep space for genuine state changes. Remove empty slots that have no purpose.
 
-Judge each change by what becomes easier to find, read, compare, or do. A higher count of visible items alone does not establish a better design.
+Compare what people can find, read, decide and do. Judge the visual appeal separately. If both layouts support the task, which feels more inviting and distinctive?

@@ -16,7 +16,7 @@ Check the rendered colours in each supported theme. Pair colour with a [second v
 
 ## P1
 
-Apply these when they make colour choices clearer or more consistent across the interface.
+Apply these to clarify meaning, keep colour roles consistent or create a mood that suits the product.
 
 | Concept | What to consider | Platform |
 | --- | --- | --- |

@@ -1,6 +1,6 @@
 ---
 name: smart-design
-description: Design, build, or review desktop, web, and mobile interfaces. Match visual composition, information density, typography, colour, interaction, and motion to the product, its users, and their task. Refine UI copy and check scannability, accessibility, and perceived performance.
+description: Design, build, or review desktop, web, and mobile interfaces. Match composition, density, typography, colour and motion to the product and audience. Refine UI copy, microinteractions and moments of delight. Check scannability, accessibility and perceived performance.
 license: Apache-2.0
 ---
 
@@ -18,13 +18,19 @@ Use the examples as starting points. Choose solutions that fit the task.
 
 When the brief leaves the visual direction open, consider two contrasting compositions before choosing one. Give the screen a recognisable character drawn from its subject. Let typography carry some of that character through scale, weight, rhythm or an expressive headline break. Keep controls and working text easy to read. Preserve a bold choice when it helps the design feel specific to this product, and drop decoration that competes with the task.
 
+## Design for delight
+
+Consider how the product should feel at first glance, during an action and on a return visit. A detail can earn its place through beauty, personality or the pleasure of using it. Explore subtle responses to a person’s presence, movement or input. Match the intensity to the audience, task and frequency of use.
+
+A dashboard can feel satisfying when a filter smoothly reshapes a chart while its labels stay readable. A portfolio can invite exploration through artwork that responds to the pointer. Choose what suits this product.
+
 ## Motion and responsiveness
 
 Give the default experience life. Preserve motion that works. Let a chart draw on arrival, an illustration ease into view or a panel slide back towards its trigger. Carry a familiar element from one step to the next. Let text settle for reading. Give related changes a shared rhythm and let one movement lead at a time.
 
 Let brief transitions run without playback controls. Respond on contact and keep the next action available. For an automatic showcase, start gently on view and make Pause easy to reach. Honour a pause until the user resumes. Use [Motion and interaction](references/motion-and-interaction.md) for playback, animated data and expressive feedback.
 
-When refining controls, lists or transitions, consult [Interaction patterns](references/interaction-patterns.md). Look for opportunities to make familiar actions feel carefully crafted. Choose or adapt a pattern only when it improves the task. Preserve the product’s character and feel free to devise a better solution.
+Use [Interaction patterns](references/interaction-patterns.md) for ideas when refining controls, lists or transitions. Adapt a pattern or invent a better fit. Keep the interaction easy to understand and enjoyable to repeat.
 
 ## Second design pass
 
@@ -36,7 +42,9 @@ Try the main task. Critique the composition, hierarchy, typography, use of space
 
 **Inspect fine details at actual display size.** Compare text baselines, icon positions, padding and gaps across similar controls and rows. Check the optical centring and visual weight of symbols beside text. Recheck alignment when text grows or wraps.
 
-Watch the default experience at normal speed, including the first view and an update. Where does it feel lifeless? Where do two things compete for attention? Repeat or reverse a frequent action mid-transition. For ongoing playback, watch a full change and test Pause and Resume. Test motion preferences separately. Refine the weakest aspect and watch it again.
+**Check for delight.** Does the interface feel alive? What gives it a distinctive personality? Which detail feels genuinely enjoyable? Where could an ordinary action feel more satisfying? Repeat the action several times. Does the detail still feel good?
+
+Watch the first view and an update at normal speed. Where do two things compete for attention? Interrupt or reverse an action mid-transition. For ongoing playback, watch a full change and test Pause and Resume. Test motion preferences separately. Refine the weakest aspect and watch it again.
 
 ## Platform key
 
@@ -59,14 +67,14 @@ Check these first on every relevant screen. Resolve barriers to completing the m
 | **Scannability** | Use descriptive headings and short groups. Put comparable values in predictable positions across items. | All |
 | **Signal-to-noise ratio** | Remove competing badges, dividers and callouts that make the key fact harder to find. | All |
 | **Visual composition** | Arrange the main subject, supporting evidence, and controls in the order people use them. Recompose for narrow screens. | All |
-| **Information density** | Fit more useful information at a glance. Trim repetition and excess padding while preserving readable text and usable targets. | All |
-| **Responsive prioritisation** | As space narrows, regroup key fields and reduce decoration first. Move secondary details out of view only when the main task still works. | All |
+| **Information density** | Keep comparisons compact. Give prose and artwork room when reading or exploring is the goal. Trim wasted space while preserving legibility and usable targets. | All |
+| **Responsive prioritisation** | As space narrows, regroup key fields. Simplify competing details while preserving essential facts and the product’s character. | All |
 | **Negative space** | Use gaps to separate groups, direct attention, or limit line length. Reclaim space that forces needless scrolling or separates a control from its result. | All |
 | **Visual hierarchy** | Use size, position, and contrast to lead the eye from the key information to the next action. | All |
 | **Typography** | Choose a legible face and a clear scale for headings, labels, values, and prose. Test actual words, numbers, and line breaks. | All |
 | **Vertical alignment** | Align text, icons, indicators and controls within each row. When a label wraps, decide whether its icon belongs beside the first line or the whole block. | All |
 | **Plain language** | Use familiar terms. Name actions by their outcome, such as “Save draft”. | All |
-| **Content economy** | Shorten copy until each word helps people decide or act. Keep conditions, units and consequences clear. | All |
+| **Content economy** | Keep instructions and labels concise. Preserve the product’s voice and make conditions, units and consequences clear. | All |
 | **Redundancy reduction** | Cut explanations that repeat a label or visible result. Repeat context where it prevents mistakes or a trip back to another screen. | All |
 | **Recognition over recall** | Show relevant options, previous choices, and reference values where users need them. | All |
 | **Intuitive iconography** | Use icon-only controls for familiar, unambiguous, low-risk actions. Give other actions visible labels. | All |
@@ -83,24 +91,24 @@ Check these first on every relevant screen. Resolve barriers to completing the m
 | **Colour vision accessibility** | Check which colours users may confuse. Vary lightness or add patterns to keep categories distinct. | All |
 | **Figure–ground perception** | Keep the subject, text and active controls distinct from their surroundings. Check what competes for attention as backgrounds or states change. | All |
 | **Accessible names** | Include the visible label in the accessible name, in the same order. Give icon-only controls an action name. | All |
-| **Motion preferences** | Adapt travel, zoom and autoplay when someone requests reduced motion. Keep the result clear. Offer playback controls where people may want to pause, replay or set the pace. | All |
+| **Motion preferences** | Adapt travel, zoom and autoplay when someone requests reduced motion. Keep the result clear. For ongoing sequences, offer controls where people may want to pause, replay or set the pace. | All |
 | **Keyboard navigation** | Support a logical keyboard path through the task. Let users operate and exit controls without getting trapped. | Desktop, Web-Any |
 | **Focus management** | When a user opens an editor, make its controls the next keyboard stop. On close or failure, keep focus on a useful next action. | All |
 | **Visible focus** | Give focus a distinct visual marker. Keep the focused control clear of sticky bars and overlays. | Desktop, Web-Any |
 | **Touch targets** | Give small icons generous tap areas. Separate adjacent targets to prevent accidental taps. | Web-Mobile, Mobile App |
 | **Error prevention** | Catch invalid input early, protect unsaved work, and prevent duplicate submissions. | All |
 | **Sensible defaults** | Preselect common, low-risk choices. Leave consequential decisions to the user. | All |
-| **User control** | Let users pause, cancel, or go back where possible. Warn before discarding their work. | All |
-| **Perceived latency** | Respond to input at once. Show loading, progress and completion. Investigate silent waits near 400 ms (Doherty threshold). | All |
+| **User control** | Let people cancel a task, return to a previous step or pause long-running work where practical. Warn before discarding their work. | All |
+| **Perceived latency** | Respond to input at once. When people must wait, show loading, meaningful progress and completion. Investigate silent waits near 400 ms (Doherty threshold). | All |
 | **Immediate feedback** | Acknowledge taps, clicks and keystrokes immediately at the control. Confirm success only when the outcome is known. | All |
-| **System status** | Keep pending work visible. Show the outcome and what the user can do next if something fails. | All |
+| **System status** | Keep pending work visible. If an action fails, explain what went wrong, retain valid input and show the next step. | All |
 | **Context preservation** | Restore relevant filters, selections, scroll position, and unfinished edits when users return. | All |
 | **Layout stability** | Reserve space for incoming content. Keep updates from moving controls under a pointer or finger. | All |
 | **Responsive layout** | Reflow content and keep key actions reachable as windows resize, screens rotate, or the keyboard opens. | All |
 
 ## P1
 
-Consider these during design. Apply them where they make the task clearer, easier, or more responsive.
+Consider these during design. Apply them where they make the experience clearer, easier, more responsive or more enjoyable.
 
 | Concept | What to consider | Platform |
 | --- | --- | --- |
@@ -112,6 +120,10 @@ Consider these during design. Apply them where they make the task clearer, easie
 | **Jakob’s law** | Check how people do the same task in familiar products. Preserve the steps and outcomes they expect. | All |
 | **Postel’s law** | Accept equivalent inputs, such as phone numbers with or without spaces. Ask for clarification when a value is ambiguous. | All |
 | **Art direction** | Choose a visual character that suits the audience and brand. Carry it through type, imagery, colour, and spacing. | All |
+| **Emotional design** | Choose the feeling that fits the moment, such as curiosity during exploration or confidence before a commitment. Match the tone, imagery and behaviour to it. | All |
+| **Visceral appeal** | Look at the first view before reading. Use a striking crop, type treatment or composition to make a memorable first impression. | All |
+| **User delight** | Make a routine action satisfying. A completed task can tuck itself into the finished group while the next task stays in reach. | All |
+| **Hedonic quality** | Assess enjoyment separately from ease of use. When two versions work equally well, ask which people would look forward to using again and why. | All |
 | **Visual cohesion** | Make the interface feel deliberately composed. Repeat visual cues across related areas so people can see how the parts fit together. | All |
 | **Spatial efficiency** | Use space for the task. Keep useful comparisons in view and leave breathing room where it helps people read or focus. | All |
 | **Design intentionality** | Give each visual choice a purpose. Keep details that clarify meaning, guide attention or express the product’s character. | All |
@@ -144,6 +156,7 @@ Consider these during design. Apply them where they make the task clearer, easie
 | **Spatial consistency** | Keep recurring controls predictable as content changes. When the layout adapts, preserve the cues people use to find them again. | All |
 | **Feedforward** | Before users commit, show what will change, which items are affected, and any cost. | All |
 | **Microinteractions** | Make a press, selection or toggle feel responsive at the point of input. Keep the result clear after the feedback ends. | All |
+| **Perceived causality** | Connect the response to the exact input. A ripple can spread from the point of contact. For keyboard input, respond at the focused control. | All |
 | **Purposeful animation** | Use motion to connect an action to its effect, guide attention or give the product character. | All |
 | **State transitions** | Connect related states so users can follow what appeared, moved or disappeared. Keep stable parts still. | All |
 | **Timing** | Start promptly. Keep frequent actions quick and subtle. Let larger changes take only as long as users need to follow them. | All |
@@ -152,7 +165,7 @@ Consider these during design. Apply them where they make the task clearer, easie
 | **Save status** | When edits can be mistaken for saved work, distinguish drafts from saved changes. Show delays or failures where the user is editing. | All |
 | **Automatic reconnection** | Reconnect automatically after a drop. Preserve edits and show when the app is back in sync. | All |
 | **Silent retry** | Limit background retries to temporary failures and actions safe to repeat. Surface persistent failures. | All |
-| **Optimistic UI** | Show safe, reversible changes immediately. On failure, restore the prior state and explain what happened. | All |
+| **Optimistic UI** | Show safe, reversible changes immediately. Wait for confirmation before showing “Saved”. If a change is rejected, undo only that change and keep newer edits. | All |
 | **Progressive rendering** | Display usable sections as they arrive. Mark partial results until the remaining data loads. | All |
 | **Skeleton screens** | Match placeholders to the final layout during noticeable waits. Skip them for near-instant loads. | All |
 | **Latency masking** | Keep useful content visible and independent actions available. Show results as soon as they are ready. | All |
@@ -170,7 +183,7 @@ Consider these only after simpler fixes are in place and the likely benefit just
 
 | Concept | What to consider | Platform |
 | --- | --- | --- |
-| **Error recovery** | Explain what went wrong, retain valid input, and offer a clear way to continue. | All |
+| **Error recovery** | For complex failures, offer a way to resume at the affected step with valid input intact. | All |
 | **Deferred error reporting** | Delay only non-urgent alerts during recovery. Report blocked tasks and risks to user data immediately. | All |
 | **Forgiving interactions** | Make common slips easy to correct, for example by allowing users to restore recently deleted items. | All |
 | **Undo** | Offer a clear way to reverse a completed change. Show any time limit before the option expires. | All |
@@ -181,6 +194,8 @@ Consider these only after simpler fixes are in place and the likely benefit just
 | **Saved views** | Let users save and reopen frequently used combinations of filters, sorting, and columns. | All |
 | **Contextual help** | Place a brief hint or example where users need it. Keep the task in view. | All |
 | **Von Restorff effect** | Give an item worth remembering a distinctive treatment that sets it apart from similar items. | All |
+| **Surprise and delight** | Reward discovery with an unexpected detail, such as an illustration that reacts when a collection is complete. Keep the next action available. | All |
+| **Playful interaction** | Invite low-risk exploration. Let people try a variation, see the result immediately and return to their starting point. | All |
 | **Lazy loading** | Load deferred content as users approach it. Keep scrolling, search, and navigation working. | All |
 | **Stale-while-revalidate** | Show cached values and their age when older data is still useful. Refresh in place and flag failures. | All |
 | **Prefetching** | Prefetch likely next screens only when the expected time savings justify the data, battery, and memory cost. | All |

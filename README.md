@@ -10,9 +10,11 @@ Three independent skills for designing interfaces and keeping repository guidanc
 | [agents-md-init](skills/agents-md-init/SKILL.md) | Create an initial `AGENTS.md` or reorganise an existing one around the actual repository. |
 | [repo-memory](skills/repo-memory/SKILL.md) | Keep project conventions, setup guidance, and links accurate as the code changes. Separate shared guidance from private notes. |
 
-In `smart-design`, check P0 first. Apply P1 where it improves the task. Consider P2 when the benefit justifies the effort and complexity.
+In `smart-design`, check P0 first. Apply P1 where it makes the experience easier or more enjoyable. Consider P2 when the benefit justifies the effort and complexity.
 
 The second design pass checks the layout and main task at representative screen sizes. Can people skim the copy, spot differences without relying on colour and find the next action? Inspect text and icon alignment at actual display size and with larger text.
+
+[Design for delight](skills/smart-design/SKILL.md#design-for-delight) asks what feels distinctive on first use and satisfying on repeat. A dashboard might respond to a filter with a fluid chart update. A portfolio might let the pointer change the light across an illustration.
 
 Watch the default experience in motion. A heading can slide in and settle for reading. An [automatic carousel](skills/smart-design/references/motion-and-interaction.md#automatic-playback) can advance on its own with a visible pause control. The [interaction patterns guide](skills/smart-design/references/interaction-patterns.md) covers controls, lists and transitions.
 
@@ -73,6 +75,7 @@ To install a single skill, keep only its name after `--skill`. Omit `-g` for the
 Type `/` in the Claude prompt to find a skill. If a new skill is missing, run [`/reload-skills`](https://code.claude.com/docs/en/skills) in Claude Code.
 
 - `/smart-design Review the checkout on desktop and mobile. Can I still see the total when the keyboard opens?`
+- `/smart-design Give this portfolio a memorable first impression. Try a subtle response to pointer movement and check how it feels on a phone.`
 - `/agents-md-init Inspect this repository and create a concise AGENTS.md with setup and test commands.`
 - `/repo-memory Compare the project guidance with the current build scripts and correct stale commands.`
 
