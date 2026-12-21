@@ -20,9 +20,9 @@ When the brief leaves the visual direction open, consider two contrasting compos
 
 ## Motion and responsiveness
 
-Give the default experience life. Preserve motion that works. Let the focal element make an entrance, controls respond on contact and changes settle into place. A heading can slide in briefly and then stay still while people read. Give related changes a shared rhythm and let one movement lead at a time. Keep frequent actions subtle and available throughout.
+Give the default experience life. Preserve motion that works. Let a chart draw on arrival, an illustration ease into view or a panel slide back towards its trigger. Carry a familiar element from one step to the next. Let text settle for reading. Give related changes a shared rhythm and let one movement lead at a time.
 
-For an automatic showcase, start gently on view and make Pause easy to reach. Keep a user’s pause until they choose to resume. Use [Motion and interaction](references/motion-and-interaction.md) for playback, animated data, expressive feedback and changes that happen without input.
+Let brief transitions run without playback controls. Respond on contact and keep the next action available. For an automatic showcase, start gently on view and make Pause easy to reach. Honour a pause until the user resumes. Use [Motion and interaction](references/motion-and-interaction.md) for playback, animated data and expressive feedback.
 
 When refining controls, lists or transitions, consult [Interaction patterns](references/interaction-patterns.md). Look for opportunities to make familiar actions feel carefully crafted. Choose or adapt a pattern only when it improves the task. Preserve the product’s character and feel free to devise a better solution.
 
@@ -36,7 +36,7 @@ Try the main task. Critique the composition, hierarchy, typography, use of space
 
 **Inspect fine details at actual display size.** Compare text baselines, icon positions, padding and gaps across similar controls and rows. Check the optical centring and visual weight of symbols beside text. Recheck alignment when text grows or wraps.
 
-Watch the default experience at normal speed, including the first view and an update. Where does it feel lifeless? Where do two things compete for attention? Repeat or reverse a frequent action mid-transition. Check automatic sequences through a full change, pause and resume. Test motion preferences separately. Refine the weakest aspect and watch it again.
+Watch the default experience at normal speed, including the first view and an update. Where does it feel lifeless? Where do two things compete for attention? Repeat or reverse a frequent action mid-transition. For ongoing playback, watch a full change and test Pause and Resume. Test motion preferences separately. Refine the weakest aspect and watch it again.
 
 ## Platform key
 
@@ -83,7 +83,7 @@ Check these first on every relevant screen. Resolve barriers to completing the m
 | **Colour vision accessibility** | Check which colours users may confuse. Vary lightness or add patterns to keep categories distinct. | All |
 | **Figure–ground perception** | Keep the subject, text and active controls distinct from their surroundings. Check what competes for attention as backgrounds or states change. | All |
 | **Accessible names** | Include the visible label in the accessible name, in the same order. Give icon-only controls an action name. | All |
-| **Motion preferences** | When someone requests reduced motion, adapt travel, zoom and autoplay for them. Keep feedback and manual controls available. | All |
+| **Motion preferences** | Adapt travel, zoom and autoplay when someone requests reduced motion. Keep the result clear. Offer playback controls where people may want to pause, replay or set the pace. | All |
 | **Keyboard navigation** | Support a logical keyboard path through the task. Let users operate and exit controls without getting trapped. | Desktop, Web-Any |
 | **Focus management** | When a user opens an editor, make its controls the next keyboard stop. On close or failure, keep focus on a useful next action. | All |
 | **Visible focus** | Give focus a distinct visual marker. Keep the focused control clear of sticky bars and overlays. | Desktop, Web-Any |

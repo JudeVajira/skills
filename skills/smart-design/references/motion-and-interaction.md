@@ -27,6 +27,8 @@ For example, a capacity meter could show “67% used” immediately while the ba
 
 ### Automatic playback
 
+Would someone want to stop and inspect a moment? Let a chart draw once and settle without extra buttons. If it plays through a year of data, let people pause on a month or step back to compare. Give people a way to pause or hide persistent movement that competes with their task.
+
 Let a visual showcase advance on its own when browsing is the point. A passage, form or comparison needs time under the reader’s control. Separate moving artwork from stable copy when they share a view.
 
 | Concept | What to consider | Platform |
@@ -36,7 +38,7 @@ Let a visual showcase advance on its own when browsing is the point. A passage, 
 | **Playback state** | Keep a deliberate pause across pointer exit, tab changes and re-entry. Suspend offscreen playback. After rapid changes, use the latest visibility and user intent to decide whether to restart the interval. | All |
 | **Content continuity** | Change the image and caption together. Keep focus on the chosen control. Avoid announcing every automatic change to screen readers. | All |
 
-For a reduced-motion preference, start with a stable item and offer manual navigation and Play. Keep state changes clear with a short fade or an immediate update. Apply this alternative only when requested.
+When someone requests reduced motion, start the carousel on a stable item and offer manual navigation and Play. Use a short fade or an immediate update between items.
 
 ### Interaction and navigation
 
@@ -90,7 +92,7 @@ Prefer built-in animation for simple effects such as a meter filling. For a laye
 - For threshold alerts, test an active warning on first load, changes in both directions and a refresh with unchanged data. Check that the warning appears, persists and clears at the right times without repeated pulses.
 - Watch the whole action, including the return path. Check that the selection, focus and scroll position stay where the user expects.
 - For complex transitions, use pose-to-pose planning. Check that the object stays recognisable at the start, at key intermediate states and at the end.
-- Check the control while pressed and after release. Keep the new state visible through any tap highlight. Leave a clear confirmation after the movement ends.
+- Check the control while pressed and after release. Keep the new state visible through any tap highlight. A switch settling into its new position can be enough confirmation.
 - Try rapid input during a transition. The final state must reflect the accepted actions, even if an effect stops early.
 - Try slow loading and failure where relevant. Show the press immediately and reserve confirmation for a known result.
 - If an animation asset fails to load, check that people can still see the current state and complete the task.
