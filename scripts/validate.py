@@ -103,8 +103,8 @@ def main() -> None:
             check_skill_file(path, bundle)
         print(f"Checked {bundle.name} ({len(files)} Markdown files)")
 
-    for relative in ("README.md", "AGENTS.md", "docs/agent/research.md"):
-        path = ROOT / relative
+    agent_docs = sorted((ROOT / "docs" / "agent").glob("*.md"))
+    for path in (ROOT / "README.md", ROOT / "AGENTS.md", *agent_docs):
         check_links(path, path.read_text(encoding="utf-8"), ROOT)
 
 

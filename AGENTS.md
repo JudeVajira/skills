@@ -4,6 +4,7 @@ This file covers packaging, privacy, and checks across the repository. There are
 
 - [README](README.md) covers installation, usage examples, and local verification.
 - [Research notes](docs/agent/research.md) cover the skill format, CLI discovery, companion skills, and design workflows.
+- [Engineering notes](docs/agent/engineering.md) cover implementation and review principles, framework examples and comparative tests.
 - [Validator](scripts/validate.py) checks metadata and local links and flags common privacy risks.
 
 ## Codex Repo Memory Metadata
@@ -16,6 +17,8 @@ This file covers packaging, privacy, and checks across the repository. There are
 
 - Keep one installable folder per skill under `skills/`. Match the frontmatter name to the folder. Put required references inside that folder and use relative Markdown links.
 - `agents-md-init` handles setup. `repo-memory` is an optional companion for maintenance. Refer to companion skills by name so a single installation still works.
+- `smart-code` implements changes. `smart-code-review` assesses them without edits by default. Keep both standalone. Prefer language-neutral priorities and short, tested stack examples. Use domain names, preserve existing consumers and distinguish approved cleanup from changes that need a wider decision.
+- Compare coding revisions on new code, maintenance and a follow-up change. Check behaviour, total work per operation, test sensitivity and readability separately. Use independent checks even when a trial omits author tests. For reviews include clean controls. Keep generated runs outside the skill bundles.
 - In `smart-design`, use P0, P1, and P2 in order of decreasing priority. Keep one concept per row and preserve the platform column. Lead with practical advice. Where a familiar term clarifies that advice, include it in the same row. Leave room for other solutions.
 - Keep motion principles and checks in [Motion and interaction](skills/smart-design/references/motion-and-interaction.md). Use [Interaction patterns](skills/smart-design/references/interaction-patterns.md) for reusable examples that fit existing tasks. Leave product-specific effects out of the shared guide.
 - Keep visual guidance specific to the task and audience. When comparing layouts, check which facts remain visible and how many actions users need to retrieve them. Keep examples in the composition guide and avoid fixed density targets.
