@@ -1,6 +1,6 @@
 # Interaction patterns
 
-Use these as examples for interactions the product already needs. Keep feedback immediate and leave the next action available. With reduced motion, preserve the same information in a stable form.
+Use these as examples for interactions the product already needs. Keep feedback immediate and leave the next action available.
 
 ## P1
 
@@ -15,6 +15,7 @@ Use these as examples for interactions the product already needs. Keep feedback 
 | **Swipe actions** | Let a row follow the gesture to reveal actions. Provide a visible alternative and a way to cancel. | Web-Mobile, Mobile App |
 | **Animated confirmation** | Briefly draw a checkmark or settle a control into its confirmed state. Keep the result legible. | All |
 | **Search expansion** | Let a compact search control expand into a focused field. Keep nearby controls predictable and preserve the query. | All |
+| **Automatic carousel** | Let the next visual glide or dissolve into view after a quiet interval. Keep Pause and navigation in reach. Follow the [playback guidance](motion-and-interaction.md#automatic-playback). | All |
 
 ## P2
 

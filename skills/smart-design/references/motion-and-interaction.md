@@ -1,6 +1,6 @@
 # Motion and interaction
 
-Check the first view, a common action and a change that happens without user input. Ask what people need to notice and what they can do next. If those answers are already clear, keep the interaction simple.
+Watch the first view, a common action and a change that happens without user input. Pick a focal movement that suits the product. Keep useful existing animation, including autoplay. If the scene feels busy, quiet the competing element first.
 
 A settings switch might settle into place as the affected value updates. A photo story might carry an image into the reading view. Give each product its own pace.
 
@@ -12,7 +12,7 @@ Check how the layout changes the interaction. A wide view might need a brief hig
 
 | Concept | What to consider | Platform |
 | --- | --- | --- |
-| **Entrance animation** | Introduce the focal element as the view opens. Skip repeated entrances when users return to the same state. | All |
+| **Entrance animation** | Let a heading or image slide or fade into place on arrival. Settle quickly and keep the reading position steady through updates. | All |
 | **Animated data visualisation** | Let a bar fill or a gauge settle to show magnitude. Display the actual value immediately. | All |
 | **Value interpolation** | On updates, move from the current position to the latest value. Avoid restarting from zero. | All |
 | **State-driven animation** | Let the latest task state control playback. If a save fails, interrupt the pending animation and show the error immediately. | All |
@@ -24,6 +24,19 @@ Check how the layout changes the interaction. A wide view might need a brief hig
 | **Habituation** | Reserve distinctive cues for meaningful changes so routine activity does not compete with important events. | All |
 
 For example, a capacity meter could show “67% used” immediately while the bar fills once to 67%. Keep the configured alert marker fixed, say at 80%. If the alert is already active when the view opens, show the warning immediately. If usage crosses the threshold later, draw attention to the change once.
+
+### Automatic playback
+
+Let a visual showcase advance on its own when browsing is the point. A passage, form or comparison needs time under the reader’s control. Separate moving artwork from stable copy when they share a view.
+
+| Concept | What to consider | Platform |
+| --- | --- | --- |
+| **Autoplay** | Start an automatic carousel when visible. Give each item time to register. Keep the controls still and offer visible Pause, Resume and manual navigation. | All |
+| **Playback control** | Put the rotation control first in the carousel’s tab order. Pause on hover. Stop on keyboard focus or manual navigation until the user restarts it. | Web-Any, Desktop |
+| **Playback state** | Keep a deliberate pause across pointer exit, tab changes and re-entry. Suspend offscreen playback. After rapid changes, use the latest visibility and user intent to decide whether to restart the interval. | All |
+| **Content continuity** | Change the image and caption together. Keep focus on the chosen control. Avoid announcing every automatic change to screen readers. | All |
+
+For a reduced-motion preference, start with a stable item and offer manual navigation and Play. Keep state changes clear with a short fade or an immediate update. Apply this alternative only when requested.
 
 ### Interaction and navigation
 
@@ -41,7 +54,7 @@ For example, a capacity meter could show “67% used” immediately while the ba
 | **Secondary action** | Let a supporting change reinforce the main action. A total can update quietly as the user checks an item. | All |
 | **Follow-through** | Let related elements settle just after the main movement ends. Keep the next action available throughout. | All |
 | **Motion consistency** | Reuse timing and direction for similar actions. Make forward and reverse transitions feel related. | All |
-| **Interaction frequency** | Try the action several times in a row. Shorten or remove movement that gets in the way. | All |
+| **Interaction frequency** | Try the action several times in a row. Shorten repeated travel while keeping the response to each input clear. | All |
 | **Motion performance** | Check for stutter, late image swaps and layout jumps with realistic content. Keep input responsive under load. | All |
 | **Gesture-driven motion** | Follow the gesture continuously. Use release speed and distance to settle or return. Keep a simple alternative. | Web-Mobile, Mobile App |
 | **Hover feedback** | Indicate the target on pointer entry. Keep the same action discoverable by touch and keyboard. | Desktop, Web-Desktop |
@@ -50,7 +63,7 @@ For example, a capacity meter could show “67% used” immediately while the ba
 
 | Concept | What to consider | Platform |
 | --- | --- | --- |
-| **Pulsing animation** | A brief, gentle pulse can mark a new warning. Let it settle into a steady indicator. Skip the pulse with reduced motion. | All |
+| **Pulsing animation** | A brief, gentle pulse can mark a new warning. Let it settle into a steady indicator. | All |
 | **Progressive reveal** | Reveal related details in a useful order. Keep essential information and actions available from the start. | All |
 | **Animated counters** | Count towards a total when the change itself matters. Show exact figures immediately when people need to compare or act on them. | All |
 | **Spring physics** | Give a dragged or released object a sense of weight. Limit overshoot near reading and input areas. | All |
@@ -68,7 +81,7 @@ For example, a capacity meter could show “67% used” immediately while the ba
 | **Animation assets** | Consider Lottie or a similar player for complex, reusable artwork when the visual benefit justifies the download and rendering cost. | All |
 | **Celebratory feedback** | Reserve expressive moments for meaningful milestones. Let users continue immediately. | All |
 | **Scroll-driven animation** | Tie a reveal to the reader’s progress where it helps tell the story. Keep content accessible at any scroll speed. | Web-Any, Mobile App |
-| **Parallax** | Use depth sparingly when layers help explain a scene. Provide a stable view with reduced motion. | All |
+| **Parallax** | Let foreground and background travel at different rates to convey depth. Keep reading surfaces stable. | All |
 
 Prefer built-in animation for simple effects such as a meter filling. For a layered illustration, named segments can link the artwork to task states. For example, loop the pending segment only while work continues and play the success segment once on confirmation.
 
@@ -81,4 +94,5 @@ Prefer built-in animation for simple effects such as a meter filling. For a laye
 - Try rapid input during a transition. The final state must reflect the accepted actions, even if an effect stops early.
 - Try slow loading and failure where relevant. Show the press immediately and reserve confirmation for a known result.
 - If an animation asset fails to load, check that people can still see the current state and complete the task.
-- With reduced motion, remove unnecessary travel, zoom and looping. Keep status, selection and feedback clear without relying on animation events.
+- For autoplay, watch an unprompted advance. Try a quick scroll out of view and back. Pause, leave and return, then restart. Test keyboard entry, pointer hover and touch separately. Check that one interval advances one item.
+- Switch motion preferences while the view is open. Keep status, selection and feedback clear even if an animation never finishes.

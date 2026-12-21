@@ -20,9 +20,9 @@ When the brief leaves the visual direction open, consider two contrasting compos
 
 ## Motion and responsiveness
 
-Consider the first view, user input and data updates. Let controls respond at once. Use motion to show magnitude, connect an action to its result or draw attention to a new warning. Coordinate nearby changes so the main action stays clear. Match the emphasis to the urgency and keep frequent actions subtle. Keep text readable and controls available throughout.
+Give the default experience life. Preserve motion that works. Let the focal element make an entrance, controls respond on contact and changes settle into place. A heading can slide in briefly and then stay still while people read. Give related changes a shared rhythm and let one movement lead at a time. Keep frequent actions subtle and available throughout.
 
-Look for moments where an animated icon or illustration could clarify a change or give the product character. Use [Motion and interaction](references/motion-and-interaction.md) to choose and test these cues.
+For an automatic showcase, start gently on view and make Pause easy to reach. Keep a user’s pause until they choose to resume. Use [Motion and interaction](references/motion-and-interaction.md) for playback, animated data, expressive feedback and changes that happen without input.
 
 When refining controls, lists or transitions, consult [Interaction patterns](references/interaction-patterns.md). Look for opportunities to make familiar actions feel carefully crafted. Choose or adapt a pattern only when it improves the task. Preserve the product’s character and feel free to devise a better solution.
 
@@ -36,7 +36,7 @@ Try the main task. Critique the composition, hierarchy, typography, use of space
 
 **Inspect fine details at actual display size.** Compare text baselines, icon positions, padding and gaps across similar controls and rows. Check the optical centring and visual weight of symbols beside text. Recheck alignment when text grows or wraps.
 
-Watch the first view and subsequent updates at normal speed. Repeat a frequent action quickly, reverse it mid-transition where possible, and check the result with reduced motion. Preserve what works and refine the weakest aspects. Render the result again and check that the changes help without introducing new problems.
+Watch the default experience at normal speed, including the first view and an update. Where does it feel lifeless? Where do two things compete for attention? Repeat or reverse a frequent action mid-transition. Check automatic sequences through a full change, pause and resume. Test motion preferences separately. Refine the weakest aspect and watch it again.
 
 ## Platform key
 
@@ -83,7 +83,7 @@ Check these first on every relevant screen. Resolve barriers to completing the m
 | **Colour vision accessibility** | Check which colours users may confuse. Vary lightness or add patterns to keep categories distinct. | All |
 | **Figure–ground perception** | Keep the subject, text and active controls distinct from their surroundings. Check what competes for attention as backgrounds or states change. | All |
 | **Accessible names** | Include the visible label in the accessible name, in the same order. Give icon-only controls an action name. | All |
-| **Reduced motion** | Respect reduced motion preferences. Replace unnecessary movement with clear, stable cues for state changes. | All |
+| **Motion preferences** | When someone requests reduced motion, adapt travel, zoom and autoplay for them. Keep feedback and manual controls available. | All |
 | **Keyboard navigation** | Support a logical keyboard path through the task. Let users operate and exit controls without getting trapped. | Desktop, Web-Any |
 | **Focus management** | When a user opens an editor, make its controls the next keyboard stop. On close or failure, keep focus on a useful next action. | All |
 | **Visible focus** | Give focus a distinct visual marker. Keep the focused control clear of sticky bars and overlays. | Desktop, Web-Any |
@@ -144,7 +144,7 @@ Consider these during design. Apply them where they make the task clearer, easie
 | **Spatial consistency** | Keep recurring controls predictable as content changes. When the layout adapts, preserve the cues people use to find them again. | All |
 | **Feedforward** | Before users commit, show what will change, which items are affected, and any cost. | All |
 | **Microinteractions** | Make a press, selection or toggle feel responsive at the point of input. Keep the result clear after the feedback ends. | All |
-| **Purposeful animation** | Use motion to connect an action to its effect, guide attention or help people follow a change. | All |
+| **Purposeful animation** | Use motion to connect an action to its effect, guide attention or give the product character. | All |
 | **State transitions** | Connect related states so users can follow what appeared, moved or disappeared. Keep stable parts still. | All |
 | **Timing** | Start promptly. Keep frequent actions quick and subtle. Let larger changes take only as long as users need to follow them. | All |
 | **Interruptible animation** | Let the next input redirect an active transition from its current position. Never queue outdated effects. | All |

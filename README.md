@@ -12,9 +12,9 @@ Three independent skills for designing interfaces and keeping repository guidanc
 
 In `smart-design`, check P0 first. Apply P1 where it improves the task. Consider P2 when the benefit justifies the effort and complexity.
 
-The second design pass checks the layout and main task at representative screen sizes. Can people skim the copy, spot differences without relying on colour and find the next action? Inspect text and icon alignment at actual display size and with larger text. For interactive screens, the review also covers transitions, rapid input and reduced motion.
+The second design pass checks the layout and main task at representative screen sizes. Can people skim the copy, spot differences without relying on colour and find the next action? Inspect text and icon alignment at actual display size and with larger text.
 
-The [interaction patterns guide](skills/smart-design/references/interaction-patterns.md) gives 17 examples for controls, lists and transitions. Choose the ones that help users follow an action, such as seeing where a removed row returns after Undo.
+Watch the default experience in motion. A heading can slide in and settle for reading. An [automatic carousel](skills/smart-design/references/motion-and-interaction.md#automatic-playback) can advance on its own with a visible pause control. The [interaction patterns guide](skills/smart-design/references/interaction-patterns.md) covers controls, lists and transitions.
 
 ## Install with the Skills CLI
 
@@ -51,7 +51,7 @@ npx skills add JudeVajira/skills --skill smart-design agents-md-init repo-memory
 In Codex, type `$` to select a skill and describe your task.
 
 - `$smart-design Review this inventory screen. Which fields should staff be able to compare without scrolling? Keep it readable on a phone.`
-- `$smart-design Make filtering this list feel responsive. Check what happens when I change filters quickly or turn on reduced motion.`
+- `$smart-design Keep this gallery lively. Show me how it starts, how the caption settles and how I can pause and resume it on a phone.`
 - `$smart-design Review this capacity meter on first load, when usage changes and when it crosses the alert threshold.`
 - `$smart-design Review the checkout on a phone. What happens if I tap Pay twice during a slow connection?`
 - `$agents-md-init Inspect this repository and create a concise AGENTS.md. Link to existing setup instructions.`
