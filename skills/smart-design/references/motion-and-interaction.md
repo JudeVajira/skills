@@ -87,13 +87,10 @@ When someone requests reduced motion, start the carousel on a stable item and of
 
 ## P2
 
-Choose effects that fit the subject and input device. Use hover effects when the device supports hover. Keep the cursor visible and targets steady. Make actions clear on touch and keyboard through press and focus feedback. Decorative effects can vary across devices.
+When a change is easy to miss or hard to follow, try a cue that connects the action to its result. Check the effect at normal speed and on repeat use.
 
 | Concept | What to consider | Platform |
 | --- | --- | --- |
-| **Proximity feedback** | Let the nearest edge of a control brighten as the pointer approaches. Keep the control recognisable at rest. | Desktop, Web-Desktop |
-| **Pointer-driven animation** | Let a soft light move across artwork with the pointer and fade on exit. Keep the effect behind the content and away from text. | Desktop, Web-Desktop |
-| **Cursor parallax** | Move foreground artwork slightly more than the background as the pointer travels. Anchor labels and controls. | Desktop, Web-Desktop |
 | **Pulsing animation** | A brief, gentle pulse can mark a new warning. Let it settle into a steady indicator. | All |
 | **Progressive reveal** | Reveal related details in a useful order. Keep essential information and actions available from the start. | All |
 | **Animated counters** | Count towards a total when the change itself matters. Show exact figures immediately when people need to compare or act on them. | All |
@@ -105,12 +102,22 @@ Choose effects that fit the subject and input device. Use hover effects when the
 | **Staggered animation** | Sequence a few related elements to suggest order. Keep all controls ready for use. | All |
 | **Morphing** | Transform a familiar shape when the same control changes function or state. | All |
 | **Haptic feedback** | Reinforce a meaningful threshold or outcome with a brief tactile cue where supported. | Mobile App |
-| **Ambient motion** | Use subtle movement when it supports the atmosphere or communicates activity. Keep reading areas calm. | All |
 | **Animated illustrations** | Use a short illustration to demonstrate a first step in onboarding or an empty state. Keep the action visible throughout. | All |
 | **Motion storytelling** | Show how one step leads to the next. Let people pause or revisit a sequence that explains a process. | All |
 | **Branded motion** | Carry a recognisable movement from the artwork into a control. For example, a drawn line can finish an arrow on focus, hover or press. Keep the target still. | All |
-| **Animation assets** | Consider Lottie or a similar player for complex, reusable artwork when the visual benefit justifies the download and rendering cost. | All |
 | **Celebratory feedback** | Celebrate a meaningful milestone once the outcome is confirmed. Let people continue immediately. | All |
+
+## P3
+
+Choose extra effects that suit the product and input device. Use hover only where supported. Keep the cursor visible and targets steady. Preserve press and focus feedback on touch and keyboard.
+
+| Concept | What to consider | Platform |
+| --- | --- | --- |
+| **Proximity feedback** | Let the nearest edge of a control brighten as the pointer approaches. Keep the control recognisable at rest. | Desktop, Web-Desktop |
+| **Pointer-driven animation** | Let a soft light move across artwork with the pointer and fade on exit. Keep the effect behind the content and away from text. | Desktop, Web-Desktop |
+| **Cursor parallax** | Move foreground artwork slightly more than the background as the pointer travels. Anchor labels and controls. | Desktop, Web-Desktop |
+| **Ambient motion** | Use subtle movement when it supports the atmosphere or communicates activity. Keep reading areas calm. | All |
+| **Animation assets** | Consider Lottie or a similar player for complex, reusable artwork when the visual benefit justifies the download and rendering cost. | All |
 | **Scroll-driven animation** | Tie a reveal to the reader’s progress where it helps tell the story. Keep content accessible at any scroll speed. | Web-Any, Mobile App |
 | **Parallax** | Let layers of an illustration scroll at different rates to convey depth. Keep reading surfaces stable. | All |
 

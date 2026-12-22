@@ -19,13 +19,22 @@ Adapt these examples to make actions clear, satisfying or playful. Keep feedback
 
 ## P2
 
+Choose a pattern for a specific problem, such as overlapping content, a missed notice or an accidental action.
+
+| Concept | What to consider | Platform |
+| --- | --- | --- |
+| **Avatar fan-out** | Separate overlapping portraits on hover, focus or tap to help users identify individuals. | All |
+| **Toast stacking** | Compress related notices without hiding urgent messages or time-limited actions. Let users inspect the stack. | All |
+| **Hold to confirm** | Show the hold progress and cancel on early release. Provide an accessible option that requires no timed gesture. | All |
+
+## P3
+
+Try a distinctive variation when it adds enough character to justify the work. Keep the control easy to use repeatedly.
+
 | Concept | What to consider | Platform |
 | --- | --- | --- |
 | **Theme wipe** | Reveal the new theme from the switch when the change is deliberate and text stays readable. | All |
 | **Number odometer** | Roll only the digits that changed when direction matters. Keep exact values immediately accessible. | All |
 | **Toggle squash** | Let the thumb stretch slightly during travel and settle into its final shape. Keep the state unmistakable. | All |
-| **Avatar fan-out** | Separate overlapping portraits on hover, focus or tap to help users identify individuals. | All |
-| **Toast stacking** | Compress related notices without hiding urgent messages or time-limited actions. Let users inspect the stack. | All |
 | **Carousel depth** | Give the selected item visual priority through scale or depth. Keep neighbouring items recognisable. | All |
-| **Hold to confirm** | Show the hold progress and cancel on early release. Provide an accessible option that requires no timed gesture. | All |
 | **Velocity tilt** | Let a dragged item lean slightly with speed while the intended drop location remains clear. | All |

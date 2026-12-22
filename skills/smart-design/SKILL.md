@@ -12,7 +12,16 @@ Before choosing a layout, ask what people need to read together, compare or find
 
 Use [Composition and typography](references/composition-and-typography.md) for new screens, redesigns, responsive layouts, UI copy and fine alignment. Use [Colour and perception](references/colour-and-perception.md) for palettes, contrast, themes and differences people need to spot at a glance.
 
-Use the examples as starting points. Choose solutions that fit the task.
+## How to prioritise
+
+Use this scale throughout the skill and its references. Treat examples as starting points. Choose solutions that fit the task and platform.
+
+- **[P0](#p0)** — Fix barriers to access, understanding and task completion first. Protect essential information and user input.
+- **[P1](#p1)** — Include visual craftsmanship, clear grouping, responsive feedback and purposeful motion in every relevant design pass.
+- **[P2](#p2)** — Address a specific difficulty in the existing task. Choose the simplest effective solution and check that it helps.
+- **[P3](#p3)** — Consider optional capabilities, optimisations or special effects after simpler improvements. Weigh the benefit against effort and added complexity.
+
+In reviews, label findings P0–P3 by their impact on the actual task. Lead with the highest priority. The tables give defaults. A spacing issue that hides a critical value is P0. Bulk actions move up from P3 when the main task is approving hundreds of records together.
 
 ## Creative freedom
 
@@ -38,13 +47,15 @@ Use [Interaction patterns](references/interaction-patterns.md) for ideas when re
 
 ## Second design pass
 
-Once the interface is complete, inspect the rendered design at representative screen sizes.
+Inspect the rendered design at representative screen sizes. For a redesign, compare the original and revised views with the same content, state and viewport. Which details made the original clear or distinctive? Check that the changes preserve those strengths.
 
 **Check content and visual clarity.** Scan the screen before reading the details. Can you find the key fact, spot what differs and identify the next action? Cut repeated explanations. Where comparisons require reading whole paragraphs, try short labels, aligned values, icons or colour. Check that key differences remain clear without colour.
 
 Try the main task. Critique the composition, hierarchy, typography, use of space and usability. Check that shorter copy still covers the facts and consequences people need to decide.
 
-**Inspect fine details at actual display size.** Compare text baselines, icon positions, padding and gaps across similar controls and rows. Check the optical centring and visual weight of symbols beside text. Recheck alignment when text grows or wraps.
+**Inspect key components in isolation.** Look at labels, badges and controls at actual size. Which details feel generic? Try a change to the type, spacing, icon or colour. [Compare the alternatives](references/composition-and-typography.md#review-a-component) alongside the surrounding content.
+
+**Check the details in context.** Compare text baselines, icon positions, padding and gaps across similar controls and rows. Check the optical centring and visual weight of symbols beside text. Recheck alignment when text grows or wraps.
 
 **Check for delight.** Does the interface feel alive? Which response feels specific to this product? Where could an ordinary action feel more satisfying? Try a detail drawn from the subject or artwork. Repeat the action several times. Does the detail still feel good?
 
@@ -60,7 +71,7 @@ Use the target device and input method to refine these defaults. Check touch tar
 
 ## P0
 
-Check these first on every relevant screen. Resolve barriers to completing the main task before adding refinements.
+Can people understand the current state, make an informed decision and complete the task?
 
 | Concept | What to consider | Platform |
 | --- | --- | --- |
@@ -112,7 +123,7 @@ Check these first on every relevant screen. Resolve barriers to completing the m
 
 ## P1
 
-Consider these during design. Apply them where they make the experience clearer, easier, more responsive or more enjoyable.
+What would make this screen clearer, easier to use or more enjoyable on repeat visits?
 
 | Concept | What to consider | Platform |
 | --- | --- | --- |
@@ -124,6 +135,10 @@ Consider these during design. Apply them where they make the experience clearer,
 | **Jakob’s law** | Check how people do the same task in familiar products. Preserve the steps and outcomes they expect. | All |
 | **Postel’s law** | Accept equivalent inputs, such as phone numbers with or without spaces. Ask for clarification when a value is ambiguous. | All |
 | **Art direction** | Choose a visual character that suits the audience and brand. Carry it through type, imagery, colour, and spacing. | All |
+| **Design preservation** | Identify the strongest parts of the existing design before changing it. Keep useful groupings, colour relationships and distinctive details as new features appear. | All |
+| **Visual craftsmanship** | Inspect a repeated detail up close. Refine the type, icon weight and padding together. Check the result at actual size with both short and long labels. | All |
+| **Component styling** | Adapt familiar controls to the product’s shapes, type and palette. Check that default, focused, pressed and disabled states remain distinct. | All |
+| **Visual restraint** | Try a status as plain text, with an icon or with a coloured background. Choose the lightest treatment that still makes important changes easy to spot. | All |
 | **Emotional design** | Choose the feeling that fits the moment, such as curiosity during exploration or confidence before a commitment. Match the tone, imagery and behaviour to it. | All |
 | **Visceral appeal** | Look at the first view before reading. Use a striking crop, type treatment or composition to make a memorable first impression. | All |
 | **User delight** | Make a routine action satisfying. A completed task can tuck itself into the finished group while the next task stays in reach. | All |
@@ -144,6 +159,7 @@ Consider these during design. Apply them where they make the experience clearer,
 | **Visual rhythm** | Repeat spacing and type patterns so users can scan rows and sections predictably. | All |
 | **Alignment** | Align related edges across rows and columns. Line up comparable figures by place value. | All |
 | **Optical alignment** | Adjust the visible shape until it looks balanced within its bounds. An asymmetrical icon can look off-centre even when its box is centred. | All |
+| **Optical spacing** | Compare the visible gaps between symbols, labels and values. Account for empty space inside icons and curved or angled edges. Preserve touch targets. | All |
 | **Gestalt principles** | Use proximity and similarity to show relationships. Use continuous lines or alignment to guide scanning. | All |
 | **Visual grouping** | Make it clear which details describe the same item and which item each action or message affects, even across separate areas. | All |
 | **Aesthetic–usability effect** | Test whether users can finish the task without hesitation or mistakes, even when the screen looks polished. | All |
@@ -151,6 +167,7 @@ Consider these during design. Apply them where they make the experience clearer,
 | **Perceived affordance** | Make interactive elements look actionable. Avoid styling static content like buttons or links. | All |
 | **Signifiers** | Show how to use less obvious controls, such as a handle on a row that users can reorder. | All |
 | **Symbol familiarity** | Use symbols people already know from their devices and everyday tools. | All |
+| **Contextual iconography** | Pair a label or identifier with a familiar symbol when it helps people recognise what the value represents. Keep the symbol, label and value together. | All |
 | **Semantic transparency** | Choose icons that suggest the intended action. Add text if the same symbol could imply a different action. | All |
 | **Icon consistency** | Use the same icon for the same action across screens and toolbars. | All |
 | **Contextual affordances** | Place an action beside the field or item it affects. Check that its scope stays clear when a long label wraps or a nearby value grows. | All |
@@ -167,8 +184,6 @@ Consider these during design. Apply them where they make the experience clearer,
 | **Interruptible animation** | Let the next input redirect an active transition from its current position. Never queue outdated effects. | All |
 | **Interaction continuity** | Preserve focus, cursor position, and active gestures while content updates in the background. | All |
 | **Save status** | When edits can be mistaken for saved work, distinguish drafts from saved changes. Show delays or failures where the user is editing. | All |
-| **Automatic reconnection** | Reconnect automatically after a drop. Preserve edits and show when the app is back in sync. | All |
-| **Silent retry** | Limit background retries to temporary failures and actions safe to repeat. Surface persistent failures. | All |
 | **Optimistic UI** | Show safe, reversible changes immediately. Wait for confirmation before showing “Saved”. If a change is rejected, undo only that change and keep newer edits. | All |
 | **Progressive rendering** | Display usable sections as they arrive. Mark partial results until the remaining data loads. | All |
 | **Skeleton screens** | Match placeholders to the final layout during noticeable waits. Skip them for near-instant loads. | All |
@@ -183,23 +198,32 @@ Consider these during design. Apply them where they make the experience clearer,
 
 ## P2
 
-Consider these only after simpler fixes are in place and the likely benefit justifies both the effort and the added complexity.
+Where might people repeat a step, miss a change or wait unnecessarily? Check the flow under those conditions. For example, protecting unsaved work is P0. Automatic reconnection is one P2 option when connections drop.
 
 | Concept | What to consider | Platform |
 | --- | --- | --- |
 | **Error recovery** | For complex failures, offer a way to resume at the affected step with valid input intact. | All |
+| **Automatic reconnection** | Reconnect automatically after a drop. Preserve edits and show when the app is back in sync. | All |
+| **Silent retry** | Limit background retries to temporary failures and actions safe to repeat. Surface persistent failures. | All |
 | **Deferred error reporting** | Delay only non-urgent alerts during recovery. Report blocked tasks and risks to user data immediately. | All |
 | **Forgiving interactions** | Make common slips easy to correct, for example by allowing users to restore recently deleted items. | All |
 | **Undo** | Offer a clear way to reverse a completed change. Show any time limit before the option expires. | All |
 | **Retry** | Let users retry with their input intact. Check uncertain outcomes first to avoid duplicate actions. | All |
 | **Draft restoration** | Recover unfinished work after interruptions. Let users resume or discard a draft and explain when it expires. | All |
+| **Contextual help** | Place a brief hint or example where users need it. Keep the task in view. | All |
+| **Von Restorff effect** | Give an item worth remembering a distinctive treatment that sets it apart from similar items. | All |
+| **Lazy loading** | Load deferred content as users approach it. Keep scrolling, search, and navigation working. | All |
+| **Stale-while-revalidate** | Show cached values and their age when older data is still useful. Refresh in place and flag failures. | All |
+
+## P3
+
+Who would use or enjoy the addition? Would the benefit justify building and maintaining it?
+
+| Concept | What to consider | Platform |
+| --- | --- | --- |
 | **Keyboard shortcuts** | Offer discoverable shortcuts for repeated actions. Avoid conflicts with platform and assistive technology shortcuts. | Desktop, Web-Desktop |
 | **Bulk actions** | Let users apply one action to multiple items. Show the count and clarify whether selection spans pages. | All |
 | **Saved views** | Let users save and reopen frequently used combinations of filters, sorting, and columns. | All |
-| **Contextual help** | Place a brief hint or example where users need it. Keep the task in view. | All |
-| **Von Restorff effect** | Give an item worth remembering a distinctive treatment that sets it apart from similar items. | All |
 | **Surprise and delight** | Reward discovery with an unexpected detail, such as an illustration that reacts when a collection is complete. Keep the next action available. | All |
 | **Playful interaction** | Invite low-risk exploration. Let people try a variation, see the result immediately and return to their starting point. | All |
-| **Lazy loading** | Load deferred content as users approach it. Keep scrolling, search, and navigation working. | All |
-| **Stale-while-revalidate** | Show cached values and their age when older data is still useful. Refresh in place and flag failures. | All |
 | **Prefetching** | Prefetch likely next screens only when the expected time savings justify the data, battery, and memory cost. | All |

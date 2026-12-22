@@ -35,11 +35,18 @@ Apply these to clarify meaning, keep colour roles consistent or create a mood th
 
 ## P2
 
-Use these as starting points when they suit the product. Give readability and meaning priority.
+If accents compete or categories blend together, try a different balance of hues. Check the result with real content.
 
 | Concept | What to consider | Platform |
 | --- | --- | --- |
 | **60–30–10 rule** | Try a rough split of 60% dominant colour, 30% secondary, and 10% accent. Adjust it to suit the hierarchy. | All |
 | **Complementary colours** | Use opposing hues to distinguish elements. Vary their intensity so the main action stands out. | All |
 | **Analogous colours** | Use neighbouring hues for cohesion. Keep different states distinct through lightness, shape, or labels. | All |
+
+## P3
+
+Consider an adaptive palette when personalisation matters. Test the range of colours the system can produce.
+
+| Concept | What to consider | Platform |
+| --- | --- | --- |
 | **Dynamic colour** | Preserve contrast, brand cues, and status meanings when system or user colours change. | All |

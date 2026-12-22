@@ -10,9 +10,9 @@ Three independent skills for designing interfaces and keeping repository guidanc
 | [agents-md-init](skills/agents-md-init/SKILL.md) | Create an initial `AGENTS.md` or reorganise an existing one around the actual repository. |
 | [repo-memory](skills/repo-memory/SKILL.md) | Keep project conventions, setup guidance, and links accurate as the code changes. Separate shared guidance from private notes. |
 
-In `smart-design`, check P0 first. Apply P1 where it makes the experience easier or more enjoyable. Consider P2 when the benefit justifies the effort and complexity.
+The [smart-design priority guide](skills/smart-design/SKILL.md#how-to-prioritise) uses four levels. Fix **P0** barriers first. Include **P1** craftsmanship and feedback in every design pass. Use **P2** to solve specific problems, such as repeated data entry. Add **P3** extras such as saved views when the benefit justifies the effort and complexity.
 
-The second design pass checks the layout and main task at representative screen sizes. Can people skim the copy, spot differences without relying on colour and find the next action? Inspect text and icon alignment at actual display size and with larger text.
+The second design pass checks the main task at representative screen sizes. [Inspect a component](skills/smart-design/references/composition-and-typography.md#review-a-component) on its own and in context. Compare a redesign with the original to see which details are worth keeping. Check that people can scan the copy, spot differences without relying on colour and find the next action.
 
 [Design for delight](skills/smart-design/SKILL.md#design-for-delight) asks what feels distinctive on first use and satisfying on repeat. A dashboard might respond to a filter with a fluid chart update. A portfolio might let the pointer change the light across an illustration.
 

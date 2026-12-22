@@ -39,6 +39,17 @@ Use the existing identity where it works. When the brief leaves room, consider d
 
 Carry that choice into the details. A distinctive feature can be functional, such as a timeline with intervals proportional to duration. If replacing every name and logo leaves a generic layout, look for a useful cue in the subject, data, or workflow. Preserve familiar interaction patterns.
 
+## Review a component
+
+Inspect a component on its own, then put it back among its neighbours. For example, compare a booking status on a confirmation screen and in a list of bookings.
+
+- **P0** — Can someone distinguish “Confirmed” from “Cancelled” without colour? Keep the status readable when the booking name wraps.
+- **P1** — Try a checkmark beside “Confirmed” on the confirmation screen. In the list, try a stronger background for cancellations. Which treatment makes the exception easiest to find?
+- **P2** — If staff keep opening bookings to find out why the status changed, try showing the reason beside the status. Check whether they can resolve the issue from the list.
+- **P3** — A custom stamp animation could give the confirmation character. Weigh that benefit against the effort to build it and keep the next action available.
+
+When adding information, compare the original and revised component at the same size. Check that a useful icon stays with its value and that new controls leave enough room for the main result.
+
 ## P1 alignment and spacing
 
 | Concept | What to consider | Platform |
@@ -46,10 +57,9 @@ Carry that choice into the details. A distinctive feature can be functional, suc
 | **Baseline alignment** | Give adjacent text a shared baseline when it reads as one line, even if the sizes or weights differ. | All |
 | **Icon-to-text alignment** | Centre inline symbols against the visible letterforms. Check arrows, chevrons and separators in the actual typeface. | All |
 | **Typographic metrics** | Compare x-height and cap height with the icon. Check how ascenders, descenders and line height affect the space above and below the text. | All |
-| **Optical spacing** | Compare the visible gaps around curved, angled and rectangular shapes. Adjust uneven gaps while keeping touch targets intact. | All |
 | **Pixel precision** | Inspect thin strokes, dividers and repeated edges at the target display scale. Correct unintended blur, gaps or shifts between states. | All |
 
-In “Draft → Published”, check where the arrow shaft sits relative to the middle of the letters. If it looks low, inspect the glyph, line height and any padding inside the icon before applying an offset. Verify the result at larger text sizes.
+In “Draft → Published”, check where the arrow shaft sits relative to the middle of the letters. Compare the visible gaps beside the arrowhead and the tail. If the arrow looks low or off-centre, inspect the glyph, line height and internal padding before applying an offset. Verify the result at larger text sizes.
 
 ## Check type and space in the rendered screen
 
