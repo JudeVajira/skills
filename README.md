@@ -16,7 +16,7 @@ The second design pass checks the layout and main task at representative screen 
 
 [Design for delight](skills/smart-design/SKILL.md#design-for-delight) asks what feels distinctive on first use and satisfying on repeat. A dashboard might respond to a filter with a fluid chart update. A portfolio might let the pointer change the light across an illustration.
 
-Watch the default experience in motion. A heading can slide in and settle for reading. An [automatic carousel](skills/smart-design/references/motion-and-interaction.md#automatic-playback) can advance on its own with a visible pause control. The [interaction patterns guide](skills/smart-design/references/interaction-patterns.md) covers controls, lists and transitions.
+Watch the default experience in motion. [Follow one item](skills/smart-design/references/motion-and-interaction.md#follow-a-change) through an update and a correction. Join an [automatic showcase](skills/smart-design/references/motion-and-interaction.md#automatic-playback) midway and check the loop. The [interaction patterns guide](skills/smart-design/references/interaction-patterns.md) covers controls, lists and transitions.
 
 ## Install with the Skills CLI
 
@@ -54,6 +54,7 @@ In Codex, type `$` to select a skill and describe your task.
 
 - `$smart-design Review this inventory screen. Which fields should staff be able to compare without scrolling? Keep it readable on a phone.`
 - `$smart-design Keep this gallery lively. Show me how it starts, how the caption settles and how I can pause and resume it on a phone.`
+- `$smart-design Polish the first visit and everyday navigation. Try switching tabs quickly, then leave the screen alone while you read.`
 - `$smart-design Review this capacity meter on first load, when usage changes and when it crosses the alert threshold.`
 - `$smart-design Review the checkout on a phone. What happens if I tap Pay twice during a slow connection?`
 - `$agents-md-init Inspect this repository and create a concise AGENTS.md. Link to existing setup instructions.`

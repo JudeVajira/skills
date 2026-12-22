@@ -8,6 +8,7 @@ especially_when:
   - A skill is missing from the CLI list.
   - Distinguishing Claude Code local installs from Claude account uploads.
   - A reference works in a clone but fails after a single-skill installation.
+  - Distinguishing frequent input from background motion and first-use moments.
   - Reviewing how design skills choose a layout for a specific product.
   - Checking named UX principles, response times or animation techniques.
 tags: [agent-skills, npx, CLI, discovery, references, smart-design, art-direction, motion, latency]
@@ -46,3 +47,6 @@ Keep each skill usable by itself. Name optional companions in the instructions a
 | [Carbon motion](https://www.carbondesignsystem.com/building-blocks/foundations/motion/overview) | Use productive motion for routine tasks and expressive motion to give selected moments character. | 2026-12-21 18:14 |
 | [Measuring the user experience of data visualization](https://essay.utwente.nl/77564/) | This chart study illustrates why animation preference and measured usability deserve separate checks. | 2026-12-21 18:14 |
 | [Motion hover example](https://motion.dev/examples/react-bobble-hover) | Tune a visual response to pointer speed. Check repeated passes over neighbouring controls. | 2026-12-21 18:14 |
+| [Animation opportunity review](https://github.com/emilkowalski/skills/blob/main/skills/find-animation-opportunities/SKILL.md) | Look for missing feedback, abrupt entrances and lost context. In this collection, use frequency to tune responses and test them during rapid input. | 2026-12-22 03:48 |
+| [Object constancy](https://bost.ocks.org/mike/constancy/) | Follow the same item through a reorder or update. Check that the transition preserves its identity. | 2026-12-22 03:49 |
+| [Operational transparency](https://hbr.org/2019/03/operational-transparency) | Consider which parts of a process people need to see to understand the work done on their behalf. | 2026-12-22 03:48 |

@@ -26,7 +26,11 @@ A dashboard can feel satisfying when a filter smoothly reshapes a chart while it
 
 ## Motion and responsiveness
 
-Give the default experience life. Preserve motion that works. Let a chart draw on arrival, an illustration ease into view or a panel slide back towards its trigger. Carry a familiar element from one step to the next. Let text settle for reading. Give related changes a shared rhythm and let one movement lead at a time.
+**Look for missed interactions.** During design and review, [follow one item](references/motion-and-interaction.md#follow-a-change) from the action or event that changes it to the visible result. Where does a press feel flat, an item disappear abruptly or an update leave people guessing? Look for a response that could only belong to this product.
+
+**Match motion to its trigger.** Give clicks, taps, keyboard actions and navigation quick, local feedback, even hundreds of times a day. Let the next input take effect immediately. For movement that repeats on its own, check whether it keeps drawing attention away from reading or work.
+
+**Make the first experience memorable.** Give a first visit, a first success or an important milestone a distinct focal moment. Let a chart draw on arrival, an illustration come to life or a finished result take centre stage. Preserve motion that works. Let text settle for reading and keep the next action available.
 
 Let brief transitions run without playback controls. Respond on contact and keep the next action available. For an automatic showcase, start gently on view and make Pause easy to reach. Honour a pause until the user resumes. Use [Motion and interaction](references/motion-and-interaction.md) for playback, animated data and expressive feedback.
 
@@ -42,9 +46,9 @@ Try the main task. Critique the composition, hierarchy, typography, use of space
 
 **Inspect fine details at actual display size.** Compare text baselines, icon positions, padding and gaps across similar controls and rows. Check the optical centring and visual weight of symbols beside text. Recheck alignment when text grows or wraps.
 
-**Check for delight.** Does the interface feel alive? What gives it a distinctive personality? Which detail feels genuinely enjoyable? Where could an ordinary action feel more satisfying? Repeat the action several times. Does the detail still feel good?
+**Check for delight.** Does the interface feel alive? Which response feels specific to this product? Where could an ordinary action feel more satisfying? Try a detail drawn from the subject or artwork. Repeat the action several times. Does the detail still feel good?
 
-Watch the first view and an update at normal speed. Where do two things compete for attention? Interrupt or reverse an action mid-transition. For ongoing playback, watch a full change and test Pause and Resume. Test motion preferences separately. Refine the weakest aspect and watch it again.
+Watch the first view at normal speed. Leave the screen alone while you read, then use it quickly. What keeps asking for attention? Does each input get a response? Interrupt or reverse an action mid-transition. For ongoing playback, watch a full change and test Pause and Resume. Test motion preferences separately. Refine the weakest aspect and watch it again.
 
 ## Platform key
 
@@ -134,7 +138,7 @@ Consider these during design. Apply them where they make the experience clearer,
 | **Accent colour hierarchy** | Reserve strong accents for priority actions and states. Use quieter treatments for secondary elements. | All |
 | **Theme adaptation** | Preserve emphasis, status meanings, and surface boundaries across light and dark themes. | All |
 | **Line length** | Limit the width of prose for comfortable reading. Give comparisons and working surfaces the width they need. | All |
-| **Numeric typography** | Use tabular figures for values that change or line up in columns. Keep units easy to associate with each value. | All |
+| **Numeric typography** | Try tabular figures. Keep a stable edge as digits come and go. Align decimal separators when precision varies. Keep signs and units with their values. | All |
 | **Proportion and scale** | Size controls and content in proportion to their importance and the available space. | All |
 | **Gestalt proximity** | Use relative spacing to show what belongs together. Check whether wrapping makes unrelated elements look connected. | All |
 | **Visual rhythm** | Repeat spacing and type patterns so users can scan rows and sections predictably. | All |
@@ -149,7 +153,7 @@ Consider these during design. Apply them where they make the experience clearer,
 | **Symbol familiarity** | Use symbols people already know from their devices and everyday tools. | All |
 | **Semantic transparency** | Choose icons that suggest the intended action. Add text if the same symbol could imply a different action. | All |
 | **Icon consistency** | Use the same icon for the same action across screens and toolbars. | All |
-| **Contextual affordances** | Place relevant actions beside the item they affect or reveal them when users select it. | All |
+| **Contextual affordances** | Place an action beside the field or item it affects. Check that its scope stays clear when a long label wraps or a nearby value grows. | All |
 | **Direct manipulation** | Let users move or edit items directly when useful. Offer another way to perform drag actions. | All |
 | **Interaction cost** | Remove unnecessary steps, reuse valid input, and calculate values users would otherwise work out by hand. | All |
 | **Fitts’s law** | Enlarge frequent targets and place them near the previous step to reduce pointer or finger travel. | All |

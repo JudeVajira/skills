@@ -8,6 +8,27 @@ Check how the layout changes the interaction. A wide view might need a brief hig
 
 ## P1
 
+### Follow a change
+
+Try an ordinary event, an exception and a correction where they apply. What changes, what stays put and how can someone tell why? Look for a result far from its cause, a jump between views or a gesture that ends in a snap. Keep enough context to understand the result after motion ends.
+
+| Concept | What to consider | Platform |
+| --- | --- | --- |
+| **Object constancy** | Keep the same item recognisable as it moves, changes or returns. When correcting an earlier result, show which item the correction affects. | All |
+| **Operational transparency** | Show the useful work happening on someone’s behalf. Make it clear what the system accepted, skipped or changed and how that affected the result. | All |
+
+For example, a photo organiser can show a new photo joining an album, a duplicate being skipped and the count changing only for the new photo. If someone undoes the import, keep the original photo in place.
+
+### Choose the response
+
+Start with the product’s existing timing and easing. Decide what starts the response, what moves, where it settles and what a second input should do. Try the result at the pace people actually work.
+
+| Situation | What to try |
+| --- | --- |
+| Frequent input | Respond at contact. Let a button compress briefly or a tab marker glide to the latest choice while content updates immediately. Keep keyboard focus visible from the start. |
+| Repeated background activity | Watch while reading. Let routine updates settle quietly. Draw fresh attention when the meaning or urgency changes. |
+| First use or a milestone | Make the important change stand out. Give the result a distinctive reveal that people can act on immediately. Keep later visits quick. |
+
 ### First view and data updates
 
 | Concept | What to consider | Platform |
@@ -59,7 +80,7 @@ When someone requests reduced motion, start the carousel on a stable item and of
 | **Secondary action** | Let a supporting change reinforce the main action. A total can update quietly as the user checks an item. | All |
 | **Follow-through** | Let related elements settle just after the main movement ends. Keep the next action available throughout. | All |
 | **Motion consistency** | Reuse timing and direction for similar actions. Make forward and reverse transitions feel related. | All |
-| **Interaction frequency** | Try the action several times in a row. Shorten repeated travel while keeping the response to each input clear. | All |
+| **Interaction frequency** | Use frequency to tune distance, duration and emphasis. Keep feedback that feels good at speed. Shorten travel or interrupt a lingering effect when it gets in the way. | All |
 | **Motion performance** | Check for stutter, late image swaps and layout jumps with realistic content. Keep input responsive under load. | All |
 | **Gesture-driven motion** | Follow the gesture continuously. Use release speed and distance to settle or return. Keep a simple alternative. | Web-Mobile, Mobile App |
 | **Hover feedback** | Indicate the target on pointer entry. Keep the same action discoverable by touch and keyboard. | Desktop, Web-Desktop |
@@ -87,7 +108,7 @@ Choose effects that fit the subject and input device. Use hover effects when the
 | **Ambient motion** | Use subtle movement when it supports the atmosphere or communicates activity. Keep reading areas calm. | All |
 | **Animated illustrations** | Use a short illustration to demonstrate a first step in onboarding or an empty state. Keep the action visible throughout. | All |
 | **Motion storytelling** | Show how one step leads to the next. Let people pause or revisit a sequence that explains a process. | All |
-| **Branded motion** | Give the product a recognisable rhythm. Carry a distinctive movement from a brand element into related interactions. | All |
+| **Branded motion** | Carry a recognisable movement from the artwork into a control. For example, a drawn line can finish an arrow on focus, hover or press. Keep the target still. | All |
 | **Animation assets** | Consider Lottie or a similar player for complex, reusable artwork when the visual benefit justifies the download and rendering cost. | All |
 | **Celebratory feedback** | Celebrate a meaningful milestone once the outcome is confirmed. Let people continue immediately. | All |
 | **Scroll-driven animation** | Tie a reveal to the reader’s progress where it helps tell the story. Keep content accessible at any scroll speed. | Web-Any, Mobile App |
@@ -106,4 +127,5 @@ Prefer built-in animation for simple effects such as a meter filling. For a laye
 - Try slow loading and failure where relevant. Check that a delayed response cannot overwrite a newer choice or leave a misleading success cue.
 - If an animation asset fails to load, check that people can still see the current state and complete the task.
 - For autoplay, watch an unprompted advance. Try a quick scroll out of view and back. Pause, leave and return, then restart. Test keyboard entry, pointer hover and touch separately. Check that one interval advances one item.
+- Join a running demo midway and watch it loop. Can you identify the current result and follow the next change? Keep a visual anchor through the handoff. Vary the pace or examples where repetition feels mechanical. Label simulated activity and keep its results consistent.
 - Switch motion preferences while the view is open. Keep status, selection and feedback clear even if an animation never finishes.

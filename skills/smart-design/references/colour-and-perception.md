@@ -24,7 +24,7 @@ Apply these to clarify meaning, keep colour roles consistent or create a mood th
 | **Categorical colour** | Use distinct hues for groups of equal importance. Keep each group's colour stable when items move or filters change. | All |
 | **Selective emphasis** | Highlight the value that changes a decision. Keep routine values neutral and readable so the exception stands out. | All |
 | **Visual encoding** | Use position or length to compare amounts, direction to show change and hue to distinguish groups. Keep exact values where precision matters. | All |
-| **Perceptual grouping** | Repeat a colour and symbol to connect related items across a chart, legend or list. Check that unrelated items do not look linked. | All |
+| **Perceptual grouping** | Repeat a colour and symbol across related views. For example, carry a category’s icon and tint from the picker to the item after selection. Keep the label visible. | All |
 | **Colour harmony** | Choose hues that work together while keeping actions, surfaces, and status indicators distinct. | All |
 | **Tonal palettes** | Build lighter and darker shades for surfaces and controls. Preserve their hierarchy across interaction states. | All |
 | **Chroma** | Use vivid colours to guide attention and muted shades to reduce competition from surrounding elements. | All |

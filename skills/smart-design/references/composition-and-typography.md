@@ -57,6 +57,7 @@ Look at the desktop and phone layouts separately. What gives each one character 
 
 - **At a glance**, check what draws attention first. Reduce the weight of competing headings, panels, or artwork if they obscure the task.
 - **At reading size**, try the longest meaningful label, a typical paragraph, and real values. Adjust the column width, line height, weight, or wrapping before reducing type size.
+- **As values change**, pair a long name with the widest realistic value. Try a separate line for the value if they compete. Can the number grow without moving the control that edits the name?
 - **On a wide screen**, check whether a narrow container hides useful comparisons. Give the work more room when it helps. Keep margins that protect focus or reading comfort.
 - **During an edit**, identify the facts people still need. If an overlay obscures them, try editing in place, showing details alongside the list, or repeating key values in the editor. Keep the selection clear.
 - **On a short screen**, try a more compact title or toolbar if it pushes useful work out of reach. Open the keyboard and trigger an error. Check that fixed controls leave the active field and its message readable.
